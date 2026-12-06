@@ -283,3 +283,7 @@ thinkingBudget=0 est refusé par gemini-3.x (400 « invalid argument ») : on en
 - `server/voice_proxy.py` + variable `VOICE_SERVER_URL` : le serveur léger (Render) confie `/api/tts` (Fatiman) et `/api/stt` (Oswald) au serveur Colab ; sonde de santé en arrière-plan ; pause de 30 s si le GPU ne répond pas ; repli automatique sur la voix/micro du téléphone.
 - App : `probeVoice()` lit `/api/health` (`voice_ready`, `speech_ready`) : sans voix serveur, voix et micro du téléphone tout de suite (plus de 2 essais ratés).
 - Notebook Colab : `BELREKOT_RATE=200` (Render envoie tout depuis une seule IP). 4 tests ajoutés (pytest 32).
+
+## v124 — Retrait des animations circulaires
+- Suppression de l'anneau jaune tournant de l'état « M ap reflechi… », des halos pulsés des états listening/speaking et de la lueur animée derrière Toma.
+- Les états restent lisibles grâce au libellé et aux trois points, sans cercle animé ; le projecteur du guide est aussi statique.
