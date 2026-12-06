@@ -151,6 +151,7 @@ _STARTUP_STATE = {"status": "starting"}
 
 def _load_background():
     try:
+        voice_proxy.status()
         load_all()
         _STARTUP_STATE["status"] = "ready" if ("llm" in M or LLM == "gemini") else "degraded"
         tts_warmup()
