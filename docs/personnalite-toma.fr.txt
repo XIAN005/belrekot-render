@@ -1,0 +1,3 @@
+Note de référence — personnalité de Toma
+
+Ce fichier renvoie désormais à la version créole canonique `personnalite-toma.txt`. Le texte d’instructions destiné aux modèles est maintenu dans cette version unique afin d’éviter des divergences entre les services IA.

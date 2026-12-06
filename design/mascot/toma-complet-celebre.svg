@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -4 84 88" width="536.3809523809524" height="536.3809523809524" role="img" aria-label="Toma, asistan an"><g stroke="#4a1d12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M25 59v8M39 59v8" fill="none"/><ellipse cx="23" cy="69" rx="5" ry="2.6" fill="#7a4a1f"/><ellipse cx="41" cy="69" rx="5" ry="2.6" fill="#7a4a1f"/><path d="M8 44Q2 38 4 30" fill="none"/><circle cx="4" cy="28.5" r="3" fill="#d9503a"/><path d="M56 44Q62 38 60 30" fill="none"/><circle cx="60" cy="28.5" r="3" fill="#d9503a"/>
+  <path d="M32 19C46 14 58 26 58 40S46 60 32 60 6 52 6 40 18 14 32 19z" fill="#d9503a"/>
+  <path d="M15 36q1-8 8-12" fill="none" stroke="#fff" stroke-width="2.6" opacity=".5"/>
+  <path d="M30 20C30 14 31 10 34 7l3 2c-2 3-2 6-2 11z" fill="#4c9a54"/>
+  <path d="M32 19C24 14 16 17 13 23c7 1 14 0 18-3z" fill="#4c9a54"/><path d="M32 19c8-5 16-2 19 4-7 1-14 0-18-3z" fill="#6dbb73"/>
+  <path d="M31 20c-5 2-9 7-9 11 4-1 8-5 10-9z" fill="#6dbb73"/><path d="M33 20c5 2 9 7 9 11-4-1-8-5-10-9z" fill="#4c9a54"/>
+  <path d="M32 21c-3 3-3 7 0 9 3-2 3-6 0-9z" fill="#6dbb73"/>
+  <path d="M19 41.5q4-5.5 8 0" fill="none" stroke-width="2.4"/><path d="M37 41.5q4-5.5 8 0" fill="none" stroke-width="2.4"/>
+  <circle cx="15.5" cy="46" r="3.4" fill="#f08a73" stroke="none" opacity=".85"/><circle cx="48.5" cy="46" r="3.4" fill="#f08a73" stroke="none" opacity=".85"/>
+  <path d="M21.5 45q10.5 15 21 0z" fill="#7a1f14"/><path d="M27 52.4q5 3.4 10 0" fill="#f08a73" stroke="none"/><path d="M9 8.4l1.288 3.312 3.312 1.288 -3.312 1.288 -1.288 3.312 -1.288 -3.312 -3.312 -1.288 3.312 -1.288z" fill="#f4c542" stroke="none"/><path d="M55 3.5999999999999996l1.5120000000000002 3.888 3.888 1.5120000000000002 -3.888 1.5120000000000002 -1.5120000000000002 3.888 -1.5120000000000002 -3.888 -3.888 -1.5120000000000002 3.888 -1.5120000000000002z" fill="#f4c542" stroke="none"/><circle cx="2" cy="22" r="1.7" fill="#5b8ee6" stroke="none"/><circle cx="62" cy="21" r="1.7" fill="#e06fa5" stroke="none"/><rect x="14" y="5" width="3.4" height="3.4" rx=".6" fill="#6dbb73" stroke="none" transform="rotate(25 15.7 6.7)"/></g></svg>

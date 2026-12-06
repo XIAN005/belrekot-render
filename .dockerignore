@@ -1,0 +1,9 @@
+.git
+__pycache__
+*.pyc
+tests
+design
+data/source-fr
+data/source-v5
+server/*.ipynb
+*.zip

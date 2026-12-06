@@ -1,0 +1,715 @@
+{
+  "lang": "ht",
+  "vèsyon": "1.0",
+  "nòt": "Diksyonè editoryal ki sòti nan vokabilè aktyèl BèlRekòt. Definisyon yo se eksplikasyon senp pou lokalizasyon; fè yon agwonòm ak yon editè kreyòl valide yo anvan piblikasyon.",
+  "tèm": [
+    {
+      "tèm": "awozaj",
+      "fòm_rekòmande": "awozaj",
+      "definisyon_senp": "Aksyon oswa fason pou bay plant yo dlo.",
+      "evite_oswa_prese": "Pa itilize “arozaj”.",
+      "egzanp_itilizasyon": "Nan tit oswa non pratik.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "wouze",
+      "fòm_rekòmande": "wouze",
+      "definisyon_senp": "Bay plant yo dlo.",
+      "evite_oswa_prese": "Pa melanje ak “awose” oswa “irige” san rezon.",
+      "egzanp_itilizasyon": "Vèb pou konsèy dirèk.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "rekòt",
+      "fòm_rekòmande": "rekòt",
+      "definisyon_senp": "Pwodwi oswa aksyon ranmase sa jaden an bay.",
+      "evite_oswa_prese": "Pa sèvi avè l pou tradui “rendement”.",
+      "egzanp_itilizasyon": "Rekòt mayi; lè rekòt la rive.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "randman",
+      "fòm_rekòmande": "randman",
+      "definisyon_senp": "Kantite pwodwi yon kilti bay sou yon sifas oswa pandan yon peryòd.",
+      "evite_oswa_prese": "Pa konfonn ak rekòt.",
+      "egzanp_itilizasyon": "Randman endikatif: t/ha.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "simen",
+      "fòm_rekòmande": "simen",
+      "definisyon_senp": "Mete grenn nan tè pou fè yo jèmen.",
+      "evite_oswa_prese": "Pa sèvi ak “plante” pou tout ka simen grenn.",
+      "egzanp_itilizasyon": "Simen mayi; simen apre lapli fin tabli.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "plante",
+      "fòm_rekòmande": "plante",
+      "definisyon_senp": "Mete yon plant, yon bouti oswa yon materyèl plant nan tè.",
+      "evite_oswa_prese": "Pa sèvi ak li kòm ranplasman otomatik pou “simen”.",
+      "egzanp_itilizasyon": "Plante bannann; plante yon bouti.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "jèminasyon",
+      "fòm_rekòmande": "jèminasyon",
+      "definisyon_senp": "Lè yon grenn kòmanse pouse epi bay premye ti plant lan.",
+      "evite_oswa_prese": "Pa konfonn ak leve plantil la nèt.",
+      "egzanp_itilizasyon": "Tanperati pou jèminasyon.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "plantil",
+      "fòm_rekòmande": "plantil",
+      "definisyon_senp": "Ti plant ki fèk pouse oswa ki ap grandi anvan transplantasyon.",
+      "evite_oswa_prese": "Pa sèvi ak “plant” pou tout ka si etap jèn nan enpòtan.",
+      "egzanp_itilizasyon": "Transplante plantil yo.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "transplantasyon",
+      "fòm_rekòmande": "transplantasyon",
+      "definisyon_senp": "Deplase yon plantil soti kote li te leve pou mete l nan plas kote l ap grandi.",
+      "evite_oswa_prese": "Pa konfonn ak simen.",
+      "egzanp_itilizasyon": "Transplantasyon tomat.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "semans",
+      "fòm_rekòmande": "semans",
+      "definisyon_senp": "Grenn oswa materyèl yo itilize pou repwodui yon kilti.",
+      "evite_oswa_prese": "Pa konfonn ak “semans” kòm aksyon; aksyon an se simen.",
+      "egzanp_itilizasyon": "Semans pwòp; semans ki triye.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "tè",
+      "fòm_rekòmande": "tè",
+      "definisyon_senp": "Materyèl ki kouvri sifas tè a kote rasin plant yo devlope.",
+      "evite_oswa_prese": "Pa ranplase “tè” ak “sol” nan langaj jeneral.",
+      "egzanp_itilizasyon": "Kalite tè; tès tè.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "matyè òganik",
+      "fòm_rekòmande": "matyè òganik",
+      "definisyon_senp": "Rès plant, bèt oswa lòt materyèl ki soti nan òganis vivan epi ki nan tè a oswa yo ajoute ladan l.",
+      "evite_oswa_prese": "Pa konfonn ak angrè chimik.",
+      "egzanp_itilizasyon": "Ogmante matyè òganik nan tè a.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "fimye",
+      "fòm_rekòmande": "fimye",
+      "definisyon_senp": "Materyèl ki soti nan dechè bèt, souvan melanje ak pay oswa lòt rès plant, yo itilize pou amelyore tè.",
+      "evite_oswa_prese": "Pa konfonn ak konpòs; yo ka sanble, men se pa menm materyèl la.",
+      "egzanp_itilizasyon": "Fimye fre; pil fimye.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "konpòs",
+      "fòm_rekòmande": "konpòs",
+      "definisyon_senp": "Materyèl ki soti nan dekonpozisyon kontwole rès òganik, tankou rès plant ak fimye.",
+      "evite_oswa_prese": "Pa rele tout fimye “konpòs”.",
+      "egzanp_itilizasyon": "Fè konpòs; pil konpòs.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "payaj",
+      "fòm_rekòmande": "payaj",
+      "definisyon_senp": "Kouch pay, fèy oswa lòt rès plant yo mete sou sifas tè a pou pwoteje li.",
+      "evite_oswa_prese": "Pa kite “paillage” nan tèks itilizatè a.",
+      "egzanp_itilizasyon": "Mete payaj sou tè a.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "angrè vèt",
+      "fòm_rekòmande": "angrè vèt",
+      "definisyon_senp": "Plant yo kiltive pou kouvri tè a oswa pou antere yo pou ajoute matyè òganik ak eleman nitritif.",
+      "evite_oswa_prese": "Pa konfonn ak angrè chimik.",
+      "egzanp_itilizasyon": "Plant kouvèti; angrè vèt.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "plant kouvèti",
+      "fòm_rekòmande": "plant kouvèti",
+      "definisyon_senp": "Plant yo plante sitou pou kouvri tè a, pwoteje li epi limite ewozyon oswa move zèb.",
+      "evite_oswa_prese": "Pa rele yo otomatikman “plant repouse”.",
+      "egzanp_itilizasyon": "Plant kouvèti tè.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "kilti asosye",
+      "fòm_rekòmande": "kilti asosye",
+      "definisyon_senp": "Lè yo plante de oswa plizyè kilti ansanm sou menm tè a pandan yon pati nan sik yo.",
+      "evite_oswa_prese": "Pa konfonn ak wotasyon kilti.",
+      "egzanp_itilizasyon": "Mayi ak pwa kòm kilti asosye.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "wotasyon kilti",
+      "fòm_rekòmande": "wotasyon kilti",
+      "definisyon_senp": "Chanje kalite kilti yo plante sou menm tè a nan sezon oswa sik ki vin apre yo.",
+      "evite_oswa_prese": "Pa konfonn ak kilti asosye, kote kilti yo grandi ansanm.",
+      "egzanp_itilizasyon": "Fè wotasyon kilti.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "jachè",
+      "fòm_rekòmande": "jachè",
+      "definisyon_senp": "Peryòd kote yo kite yon tè san kilti prensipal, pafwa avèk plant kouvèti, pou ede jere tè a.",
+      "evite_oswa_prese": "Pa tradui kòm “jaden abandone”.",
+      "egzanp_itilizasyon": "Jachè vèt.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "agroforestri",
+      "fòm_rekòmande": "agwoforèstri",
+      "definisyon_senp": "Sistèm ki mete pyebwa oswa lòt plant bwa ansanm ak kilti oswa bèt nan menm espas agrikòl la.",
+      "evite_oswa_prese": "Pa sèvi ak “agro-ekosistèm” pou menm konsèp la.",
+      "egzanp_itilizasyon": "Pyebwa lonbraj; kilti an bann.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "ewozyon",
+      "fòm_rekòmande": "ewozyon",
+      "definisyon_senp": "Lè dlo oswa van pote kouch tè a ale.",
+      "evite_oswa_prese": "Pa konfonn ak glisman tè.",
+      "egzanp_itilizasyon": "Ewozyon sou pant.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "enfiltrasyon",
+      "fòm_rekòmande": "enfiltrasyon",
+      "definisyon_senp": "Fason dlo antre nan tè a soti sou sifas li.",
+      "evite_oswa_prese": "Pa konfonn ak drenaj, ki se fason dlo soti oswa sikile nan tè a.",
+      "egzanp_itilizasyon": "Amelyore enfiltrasyon dlo.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "drenaj",
+      "fòm_rekòmande": "drenaj",
+      "definisyon_senp": "Fason dlo anplis la soti nan tè a oswa sikile pou li pa rete bloke bò rasin yo.",
+      "evite_oswa_prese": "Pa konfonn ak enfiltrasyon.",
+      "egzanp_itilizasyon": "Tè ki gen bon drenaj.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "sechrès",
+      "fòm_rekòmande": "sechrès",
+      "definisyon_senp": "Peryòd kote lapli oswa dlo disponib la pa sifi pou bezwen plant yo.",
+      "evite_oswa_prese": "Pa konfonn ak chalè sèlman.",
+      "egzanp_itilizasyon": "Sechrès sezonye.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "lesivaj",
+      "fòm_rekòmande": "lesivaj",
+      "definisyon_senp": "Lè dlo k ap desann nan tè a pote eleman nitritif oswa lòt sibstans ale pi fon.",
+      "evite_oswa_prese": "Pa ranplase ak “lave” poukont li nan eksplikasyon teknik.",
+      "egzanp_itilizasyon": "Lapli ka lakòz lesivaj azòt.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "azòt",
+      "fòm_rekòmande": "azòt",
+      "definisyon_senp": "Eleman nitritif plant bezwen; yo itilize senbòl chimik N pou li.",
+      "evite_oswa_prese": "Pa ekri “nitwojèn” nan kèk kote epi “azòt” nan lòt san yon rezon.",
+      "egzanp_itilizasyon": "Azòt (N).",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "fosfò",
+      "fòm_rekòmande": "fosfò",
+      "definisyon_senp": "Eleman nitritif plant bezwen; yo itilize senbòl P pou li.",
+      "evite_oswa_prese": "Pa konfonn ak fosfat, ki se fòm konpoze ki gen fosfò.",
+      "egzanp_itilizasyon": "Fosfò (P); angrè fosfat.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "potasyòm",
+      "fòm_rekòmande": "potasyòm",
+      "definisyon_senp": "Eleman nitritif plant bezwen; yo itilize senbòl K pou li.",
+      "evite_oswa_prese": "Pa konfonn ak kalsyòm.",
+      "egzanp_itilizasyon": "Potasyòm (K).",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "eleman nitritif",
+      "fòm_rekòmande": "eleman nitritif",
+      "definisyon_senp": "Sibstans plant bezwen pou grandi ak fonksyone nòmalman.",
+      "evite_oswa_prese": "Evite “mank angrè” lè se plant lan ki manke eleman nitritif.",
+      "egzanp_itilizasyon": "Mank eleman nitritif.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "karans",
+      "fòm_rekòmande": "karans",
+      "definisyon_senp": "Mank yon eleman nitritif oswa yon lòt bagay plant lan bezwen.",
+      "evite_oswa_prese": "Nan premye aparisyon, esplike li kòm “mank eleman nitritif”.",
+      "egzanp_itilizasyon": "Karans azòt; karans fè.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "pH",
+      "fòm_rekòmande": "pH",
+      "definisyon_senp": "Mezi ki montre si tè a asid, net oswa alkalin.",
+      "evite_oswa_prese": "Pa rele pH la yon kantite angrè.",
+      "egzanp_itilizasyon": "pH tè a.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "tè asid",
+      "fòm_rekòmande": "tè asid",
+      "definisyon_senp": "Tè ki gen pH ki pi ba pase 7.",
+      "evite_oswa_prese": "Pa konfonn ak tè ki pòv; asidite ak fètilite se de bagay diferan.",
+      "egzanp_itilizasyon": "Tè ki gen pH ba.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "ajil",
+      "fòm_rekòmande": "ajil",
+      "definisyon_senp": "Ti patikil tè ki fen anpil; tè ki gen anpil ajil ka kenbe anpil dlo epi vin lou.",
+      "evite_oswa_prese": "Pa sèvi ak “glèz” kòm sèl non san verifye vokabilè lokal la.",
+      "egzanp_itilizasyon": "Tè ajil; tè ajil lou.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "sab",
+      "fòm_rekòmande": "sab",
+      "definisyon_senp": "Patikil tè ki pi gwo pase limon ak ajil; tè sab souvan kite dlo pase pi fasil.",
+      "evite_oswa_prese": "Pa konfonn ak pousyè.",
+      "egzanp_itilizasyon": "Tè sab.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "limon",
+      "fòm_rekòmande": "limon",
+      "definisyon_senp": "Patikil tè ki gen gwosè ant sab ak ajil.",
+      "evite_oswa_prese": "Pa sèvi ak “labou” kòm ekivalan teknik.",
+      "egzanp_itilizasyon": "Tè limon.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "rasin",
+      "fòm_rekòmande": "rasin",
+      "definisyon_senp": "Pati plant lan ki fikse li nan tè a epi ki pran dlo ak eleman nitritif.",
+      "evite_oswa_prese": "Pa konfonn ak tij.",
+      "egzanp_itilizasyon": "Rasin prensipal; rasin lateral.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "tij",
+      "fòm_rekòmande": "tij",
+      "definisyon_senp": "Pati plant lan ki soutni fèy, flè ak fwi, epi ki konekte yo ak rasin.",
+      "evite_oswa_prese": "Pa konfonn ak branch.",
+      "egzanp_itilizasyon": "Tij la fennen.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "sèv",
+      "fòm_rekòmande": "sèv",
+      "definisyon_senp": "Likid ki sikile nan plant lan epi ki pote dlo ak sibstans plant lan bezwen.",
+      "evite_oswa_prese": "Pa konfonn ak dlo irigasyon.",
+      "egzanp_itilizasyon": "Ensèk ki souse sèv.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "ensèk nuizib",
+      "fòm_rekòmande": "ensèk nuizib",
+      "definisyon_senp": "Ensèk ki lakòz domaj nan plant oswa nan rekòt.",
+      "evite_oswa_prese": "Pa rele tout ensèk “nuizib”; gen ensèk ki itil.",
+      "egzanp_itilizasyon": "Ensèk nuizib ak ensèk benefik.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "predatè natirèl",
+      "fòm_rekòmande": "predatè natirèl",
+      "definisyon_senp": "Òganis ki manje lòt òganis nuizib.",
+      "evite_oswa_prese": "Pa konfonn ak parazit.",
+      "egzanp_itilizasyon": "Pwoteje predatè natirèl yo.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "parazit",
+      "fòm_rekòmande": "parazit",
+      "definisyon_senp": "Òganis ki viv sou oswa nan yon lòt òganis epi ki jwenn resous nan men li.",
+      "evite_oswa_prese": "Pa sèvi kòm sinonim otomatik pou predatè.",
+      "egzanp_itilizasyon": "Ensèk parazit; plant parazit.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "akaryen",
+      "fòm_rekòmande": "akaryen",
+      "definisyon_senp": "Ti òganis ki sanble ak tik; gen kèk ki atake plant.",
+      "evite_oswa_prese": "Pa rele tout akaryen “ensèk”: yo pa ensèk.",
+      "egzanp_itilizasyon": "Akaryen; tik wouj.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "nematòd",
+      "fòm_rekòmande": "nematòd",
+      "definisyon_senp": "Ti vè ki souvan mikwoskopik; kèk kalite viv nan rasin epi domaje plant.",
+      "evite_oswa_prese": "Pa fè konprann tout nematòd bay maladi.",
+      "egzanp_itilizasyon": "Nematòd nan rasin.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "chanpiyon",
+      "fòm_rekòmande": "chanpiyon",
+      "definisyon_senp": "Gwoup òganis ki gen ladan anpil ajan ki lakòz maladi plant.",
+      "evite_oswa_prese": "Pa konfonn ak bakteri oswa viris.",
+      "egzanp_itilizasyon": "Maladi chanpiyon.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "bakteri",
+      "fòm_rekòmande": "bakteri",
+      "definisyon_senp": "Mikwo-òganis; kèk kalite ka lakòz maladi plant.",
+      "evite_oswa_prese": "Pa konfonn ak chanpiyon oswa viris.",
+      "egzanp_itilizasyon": "Maladi bakteri.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "viris",
+      "fòm_rekòmande": "viris",
+      "definisyon_senp": "Ajan enfektye ki ka lakòz maladi nan plant.",
+      "evite_oswa_prese": "Pa rele l bakteri.",
+      "egzanp_itilizasyon": "Maladi viris.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "mildiou",
+      "fòm_rekòmande": "mildiou",
+      "definisyon_senp": "Non yo bay kèk maladi plant ki bay tach ak kwasans tankou mwazi; idantifikasyon egzak depann de kilti a ak ajan an.",
+      "evite_oswa_prese": "Pa sipoze tout tach fèy se mildiou.",
+      "egzanp_itilizasyon": "Mildiou sou fèy.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "lawouj",
+      "fòm_rekòmande": "lawouj",
+      "definisyon_senp": "Maladi plant ki souvan bay ti poud oswa tach koulè zoranj, wouj-mawon oswa mawon sou fèy.",
+      "evite_oswa_prese": "Pa konfonn ak lawouze (ti gout dlo sou plant).",
+      "egzanp_itilizasyon": "Maladi lawouj.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "oyidyòm",
+      "fòm_rekòmande": "oyidyòm",
+      "definisyon_senp": "Maladi plant ki souvan parèt tankou yon poud blan sou fèy oswa lòt pati plant lan.",
+      "evite_oswa_prese": "Pa konfonn ak mildiou.",
+      "egzanp_itilizasyon": "Poud blan ki ka endike oyidyòm.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "flètris",
+      "fòm_rekòmande": "flètris",
+      "definisyon_senp": "Lè plant lan pèdi fèmte, fèy ak tij li pandye; sa ka gen plizyè kòz.",
+      "evite_oswa_prese": "Pa trete flètris kòm non yon sèl maladi.",
+      "egzanp_itilizasyon": "Plant lan ap fè flètris.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "solarizasyon",
+      "fòm_rekòmande": "solarizasyon",
+      "definisyon_senp": "Teknik kote yo kouvri tè ki mouye ak plastik transparan pou chalè solèy la monte epi diminye kèk òganis nuizib nan tè a.",
+      "evite_oswa_prese": "Pa prezante li kòm garanti eliminasyon tout maladi.",
+      "egzanp_itilizasyon": "Solarizasyon tè a.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "pòt-grèf",
+      "fòm_rekòmande": "pòt-grèf",
+      "definisyon_senp": "Plant oswa pati plant ki bay rasin lan epi ki resevwa yon lòt varyete lè yo fè gref.",
+      "evite_oswa_prese": "Pa konfonn ak varyete ki bay fwi a.",
+      "egzanp_itilizasyon": "Pòt-grèf ki reziste.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "gref",
+      "fòm_rekòmande": "gref",
+      "definisyon_senp": "Teknik kote yo kole yon pati nan yon plant sou yon lòt pou yo grandi ansanm.",
+      "evite_oswa_prese": "Pa konfonn ak transplantasyon.",
+      "egzanp_itilizasyon": "Fè gref sou pòt-grèf.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "matyè plant",
+      "fòm_rekòmande": "matyè plant",
+      "definisyon_senp": "Fèy, tij, rasin ak lòt pati plant, fre oswa sèk.",
+      "evite_oswa_prese": "Pa rele tout matyè plant “fimye”.",
+      "egzanp_itilizasyon": "Rès plant; matyè plant fre.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "imobilizasyon azòt",
+      "fòm_rekòmande": "imobilizasyon azòt",
+      "definisyon_senp": "Lè mikwo-òganis ki dekonpoze materyèl ki gen anpil kabòn itilize azòt ki nan tè a pou yon tan; plant yo ka jwenn mwens azòt pandan peryòd sa a.",
+      "evite_oswa_prese": "Pa prezante li kòm azòt ki disparèt nèt.",
+      "egzanp_itilizasyon": "Rès bwa oswa pay ki poko dekonpoze.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "chan lekòl peyizan",
+      "fòm_rekòmande": "Chan Lekòl Peyizan (CEP)",
+      "definisyon_senp": "Fason aprantisaj kote peyizan yo obsève, fè ti esè epi aprann ansanm sou teren.",
+      "evite_oswa_prese": "Pa tradui CEP chak fwa si abrevyasyon lan deja prezante.",
+      "egzanp_itilizasyon": "Reyinyon ak esè nan CEP.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "prevansyon",
+      "fòm_rekòmande": "prevansyon",
+      "definisyon_senp": "Aksyon yo pran davans pou diminye risk yon pwoblèm parèt oswa gaye.",
+      "evite_oswa_prese": "Pa konfonn ak tretman yon pwoblèm ki deja la.",
+      "egzanp_itilizasyon": "Prevansyon maladi.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    },
+    {
+      "tèm": "dyagnostik",
+      "fòm_rekòmande": "dyagnostik",
+      "definisyon_senp": "Pwosesis pou idantifye yon pwoblèm apati siy, sentòm ak lòt prèv.",
+      "evite_oswa_prese": "Pa prezante yon sispèk kòm dyagnostik sèten.",
+      "egzanp_itilizasyon": "Dyagnostik sou foto ak obsèvasyon.",
+      "sous_nan_pwojè": [
+        "data/cultures_ht.json",
+        "data/belrekot_db_ht.json"
+      ],
+      "estati": "pwopozisyon pou validasyon lengwistik ak agronomik"
+    }
+  ]
+}

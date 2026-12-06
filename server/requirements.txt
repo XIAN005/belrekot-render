@@ -1,0 +1,16 @@
+# Sèvè
+fastapi
+uvicorn
+python-multipart
+scipy
+anthropic            # sèlman pou foto (opsyonèl)
+# Modèl The Trio Serie (menm vèsyon ak Space la)
+torch
+transformers>=5.18.0
+accelerate
+librosa
+soundfile
+onnxruntime
+tokenizers
+huggingface_hub
+numpy

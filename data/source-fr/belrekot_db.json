@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "version": "0.1",
+  "source": "Manuel d'agronomie tropicale appliquée à l'agriculture haïtienne (GRET/FAMV, 1990)",
+  "avertissement": "Données de 1990 tirées du manuel. Champs 'ht' (créole) rédigés par l'équipe, à faire relire. À valider avec un agronome avant publication.",
+  "langue_ui": "ht"
+ },
+ "regions": [
+  {
+   "id": "nord",
+   "ht": "Rejyon Nò",
+   "saisons": "4 saisons: petite saison des pluies avril-mai, grande saison septembre-décembre; mois le plus sec: juillet",
+   "pluie_an_mm": null,
+   "note": "Est de la plaine du Nord plus sec (1120 mm à Ouanaminthe). Une des régions les moins touchées par les cyclones.",
+   "cyclones": "faible",
+   "p": "34"
+  },
+  {
+   "id": "nord_ouest",
+   "ht": "Nòdwès",
+   "saisons": "Saisons peu distinctes (faibles pluies toute l'année)",
+   "pluie_an_mm": 800,
+   "note": "Une des régions les plus sèches; 590 mm au Môle St-Nicolas, parfois <300 mm.",
+   "cyclones": null,
+   "p": "34"
+  },
+  {
+   "id": "haute_artibonite_plateau",
+   "ht": "Plato Santral ak It Atibonit",
+   "saisons": "2 saisons: pluvieuse avril-mai à octobre (recul en juillet), sèche novembre-mars",
+   "pluie_an_mm": 1500,
+   "note": "Dépasse 2 m dans certains secteurs (Mirebalais). Région la plus continentale.",
+   "cyclones": null,
+   "p": "35"
+  },
+  {
+   "id": "basse_artibonite",
+   "ht": "Ba Atibonit",
+   "saisons": "2 saisons, très sèche",
+   "pluie_an_mm": 520,
+   "note": "520 mm à Gonaïves. Abritée des alizés.",
+   "cyclones": null,
+   "p": "35"
+  },
+  {
+   "id": "port_au_prince_cul_de_sac",
+   "ht": "Pòtoprens ak Kildesak",
+   "saisons": "4 saisons: pluies de mars-avril à début juin, petite sécheresse juin-juillet, pluies août-octobre (les plus fortes)",
+   "pluie_an_mm": null,
+   "note": "Étang Saumâtre: 500-600 mm/an; sommets du massif de la Selle: près de 3 m.",
+   "cyclones": null,
+   "p": "35"
+  },
+  {
+   "id": "sud_est",
+   "ht": "Sidès",
+   "saisons": "4 saisons: pluies avril-mai et août-octobre; sécheresse d'été peu marquée",
+   "pluie_an_mm": null,
+   "note": "Sommets > 2 m. Souvent touché par les cyclones.",
+   "cyclones": "fort",
+   "p": "36"
+  },
+  {
+   "id": "sud_ouest_caraibe",
+   "ht": "Sidwès (Kayes)",
+   "saisons": "Pluvieuse avril-novembre (baisse juin-juillet); 4 mois secs décembre-mars",
+   "pluie_an_mm": 2010,
+   "note": "Les Cayes: 2010 mm/an, records >3 m. Souvent touché par les cyclones.",
+   "cyclones": "fort",
+   "p": "36"
+  },
+  {
+   "id": "sud_ouest_jeremien",
+   "ht": "Jeremi / Grandans",
+   "saisons": "Rythme proche de Port-au-Prince, saisons moins contrastées",
+   "pluie_an_mm": null,
+   "note": "Légèrement abritée des vents pluvieux.",
+   "cyclones": null,
+   "p": "36"
+  }
+ ],
+ "climat_regles": [
+  {
+   "id": "alt_temp",
+   "texte": "La température baisse d'environ 1 °C tous les 150 à 200 m d'altitude.",
+   "p": "33"
+  },
+  {
+   "id": "semis_precoce",
+   "texte": "Environ une année sur deux, la sécheresse d'hiver se prolonge et les pluies de printemps arrivent en mai. Un semis fait après une petite pluie précoce échoue souvent et doit être refait: attendre que la saison soit installée.",
+   "p": "33"
+  },
+  {
+   "id": "temp_saisons",
+   "texte": "Saison très chaude de mars à novembre (pic juillet-août); moins chaude de décembre à février. Écart jour/nuit (10-12 °C) > écart entre mois.",
+   "p": "33"
+  }
+ ],
+ "eau_sol": [
+  {
+   "id": "rfu",
+   "texte": "La réserve facilement utilisable (RFU) vaut en général 1/2 à 2/3 de la réserve utile (RU) du sol. Les plantes souffrent avant que la RU soit vide.",
+   "p": "~250"
+  }
+ ],
+ "cultures": [
+  {
+   "id": "mais",
+   "fr": "Maïs",
+   "ht": "Mayi",
+   "besoin_eau_mm_cycle": [
+    400,
+    700
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "sorgho",
+   "fr": "Sorgho",
+   "ht": "Sòg",
+   "besoin_eau_mm_cycle": [
+    300,
+    650
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "riz",
+   "fr": "Riz",
+   "ht": "Diri",
+   "besoin_eau_mm_cycle": [
+    500,
+    800
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "haricot",
+   "fr": "Haricot",
+   "ht": "Pwa",
+   "besoin_eau_mm_cycle": [
+    250,
+    400
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "canne",
+   "fr": "Canne à sucre",
+   "ht": "Kann",
+   "besoin_eau_mm_cycle": [
+    1000,
+    1500
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "bananier",
+   "fr": "Bananier",
+   "ht": "Bannann",
+   "besoin_eau_mm_cycle": [
+    700,
+    1700
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "cafe_cacao",
+   "fr": "Caféier, cacaoyer",
+   "ht": "Kafe, Kakawo",
+   "besoin_eau_mm_cycle": [
+    800,
+    1200
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "coton",
+   "fr": "Coton",
+   "ht": "Koton",
+   "besoin_eau_mm_cycle": [
+    550,
+    950
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "tomate",
+   "fr": "Tomate",
+   "ht": "Tomat",
+   "besoin_eau_mm_cycle": [
+    300,
+    600
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "oignon",
+   "fr": "Oignon",
+   "ht": "Zonyon",
+   "besoin_eau_mm_cycle": [
+    350,
+    600
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "tabac",
+   "fr": "Tabac",
+   "ht": "Tabak",
+   "besoin_eau_mm_cycle": [
+    300,
+    500
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "pomme_de_terre",
+   "fr": "Pomme de terre",
+   "ht": "Pòmdetè",
+   "besoin_eau_mm_cycle": [
+    350,
+    700
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "patate_douce",
+   "fr": "Patate douce",
+   "ht": "Patat",
+   "besoin_eau_mm_cycle": [
+    450,
+    700
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)",
+   "pratique": "Boutures plantées au sommet de grosses buttes pour garder les tubercules hors de l'eau."
+  },
+  {
+   "id": "malanga",
+   "fr": "Malanga",
+   "ht": "Malanga",
+   "besoin_eau_mm_cycle": [
+    1400,
+    2000
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "mazombelle",
+   "fr": "Mazombelle",
+   "ht": "Mazonbèl",
+   "besoin_eau_mm_cycle": [
+    1750,
+    2500
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  },
+  {
+   "id": "manioc",
+   "fr": "Manioc",
+   "ht": "Manyòk",
+   "besoin_eau_mm_cycle": [
+    750,
+    1500
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)",
+   "plantation": "Deux périodes, au début de chaque saison des pluies. Mars-avril: associé au maïs et au vigna. Novembre: associé à la patate douce.",
+   "pratique": "Toujours sur buttes (évite le pourrissement par excès d'eau, limite l'érosion).",
+   "source_plantation": "Camp-Louise, Plaine du Nord, p.~14"
+  },
+  {
+   "id": "igname",
+   "fr": "Igname",
+   "ht": "Yanm",
+   "besoin_eau_mm_cycle": [
+    1000,
+    1500
+   ],
+   "source_eau": "Fig. 126, p.243",
+   "maladies": [],
+   "statut_maladies": "à compléter (autre source)"
+  }
+ ]
+}

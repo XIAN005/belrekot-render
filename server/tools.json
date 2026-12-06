@@ -1,0 +1,168 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "current_time",
+   "strict": true,
+   "description": "Today's date and the time right now. Use this instead of guessing what day it is.",
+   "parameters": {
+    "properties": {
+     "place": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "place"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "weather",
+   "strict": true,
+   "description": "Current weather for a place: temperature, humidity and what the sky is doing.\n\nUse this whenever asked about the weather, temperature or rain right now. Do not guess the weather. Leave place empty (null) to get the weather where the user is (phone GPS); only fill it when the user names another place.",
+   "parameters": {
+    "properties": {
+     "place": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "place"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_web",
+   "strict": true,
+   "description": "Look up a topic on Wikipedia (not the whole web). Use it rather than guessing for general facts; it does not give news or live prices.\n\nThe result is a short summary of the top pages; say what it says in\nyour own words, in Kreyòl, and do not read out URLs.",
+   "parameters": {
+    "properties": {
+     "query": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "encyclopedia",
+   "strict": true,
+   "description": "Look up a place, a person, a date in history, or the meaning of a word.\n\nPrefer this over search_web for facts that do not change — who someone was, what a country is,\nwhen something happened. It answers in Kreyòl when the Kreyòl Wikipedia has the article.",
+   "parameters": {
+    "properties": {
+     "topic": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "topic"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "remember",
+   "strict": true,
+   "description": "Keep something about the user for future conversations: their name, where they live, their work,\ntheir family, what they prefer.\n\nCall this whenever the user tells you something about themselves that would be worth knowing next\ntime. Write the fact as a short third-person sentence in Kreyòl, for example \"Li rete nan Okap\" or\n\"Li gen yon pitit ki rele Marc\". Do not store anything the user asks you not to keep.",
+   "parameters": {
+    "properties": {
+     "fact": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "fact"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "forget",
+   "strict": true,
+   "description": "Delete what you remember about something, when the user says it is wrong or asks you to forget.\n\nPass a word or two naming the subject, for example \"chen\" or \"adrès\". Everything matching is deleted.",
+   "parameters": {
+    "properties": {
+     "about": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "about"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "lookup_knowledge",
+   "strict": true,
+   "description": "Search the knowledge the user saved for BèlRekòt (businesses, products, people, anything they pasted\nin). Use it before answering a question about one of the subjects listed in your instructions.",
+   "parameters": {
+    "properties": {
+     "question": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "calculate",
+   "strict": true,
+   "description": "Evaluate an arithmetic expression exactly. Use for every calculation.",
+   "parameters": {
+    "properties": {
+     "expression": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "expression"
+    ],
+    "type": "object",
+    "additionalProperties": false
+   }
+  }
+ }
+]

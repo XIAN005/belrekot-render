@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -4 84 72" width="512" height="438.85714285714283" role="img" aria-label="Toma, asistan an"><g stroke="#4a1d12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  
+  <path d="M32 19C46 14 58 26 58 40S46 60 32 60 6 52 6 40 18 14 32 19z" fill="#d9503a"/>
+  <path d="M15 36q1-8 8-12" fill="none" stroke="#fff" stroke-width="2.6" opacity=".5"/>
+  <path d="M30 20C30 14 31 10 34 7l3 2c-2 3-2 6-2 11z" fill="#4c9a54"/>
+  <path d="M32 19C24 14 16 17 13 23c7 1 14 0 18-3z" fill="#4c9a54"/><path d="M32 19c8-5 16-2 19 4-7 1-14 0-18-3z" fill="#6dbb73"/>
+  <path d="M31 20c-5 2-9 7-9 11 4-1 8-5 10-9z" fill="#6dbb73"/><path d="M33 20c5 2 9 7 9 11-4-1-8-5-10-9z" fill="#4c9a54"/>
+  <path d="M32 21c-3 3-3 7 0 9 3-2 3-6 0-9z" fill="#6dbb73"/>
+  <ellipse cx="24.3" cy="38.7" rx="2.9" ry="3.5" fill="#2b2118" stroke="none"/><circle cx="25.3" cy="37.300000000000004" r="1.1" fill="#fff" stroke="none"/><ellipse cx="42.3" cy="38.7" rx="2.9" ry="3.5" fill="#2b2118" stroke="none"/><circle cx="43.3" cy="37.300000000000004" r="1.1" fill="#fff" stroke="none"/>
+  <circle cx="15.5" cy="46" r="3.4" fill="#f08a73" stroke="none" opacity=".85"/><circle cx="48.5" cy="46" r="3.4" fill="#f08a73" stroke="none" opacity=".85"/>
+  <path d="M17 33.6q4-3.8 8-1.6M39 35h8" fill="none"/><path d="M28 49.6q4.4 2.8 9 .2" fill="none"/><circle cx="56" cy="22" r="1.4" fill="#fff"/><circle cx="58.6" cy="16.6" r="2" fill="#fff"/><ellipse cx="57" cy="7" rx="6" ry="5.2" fill="#fff"/><text x="57" y="10.2" text-anchor="middle" font-size="8.4" font-weight="800" fill="#4a1d12" stroke="none" font-family="system-ui,sans-serif">?</text></g></svg>

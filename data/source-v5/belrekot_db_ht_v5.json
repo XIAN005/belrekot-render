@@ -1,0 +1,603 @@
+{
+  "meta": {
+    "version": "0.4",
+    "source": "Manuel d'agronomie tropicale appliquée à l'agriculture haïtienne (GRET/FAMV, 1990)",
+    "avertissement": "Données de 1990 tirées du manuel. Champs 'ht' (créole) rédigés par l'équipe, à faire relire. À valider avec un agronome avant publication.",
+    "langue_ui": "ht",
+    "avertissement_ht": "Enfòmasyon sa yo soti nan manyèl agwonomi GRET/FAMV (1990) ak gid Agrodok 28 (2004), Agrodok 30 (2007) ak Agrodok 2 (2005), epi ekip la ekri vèsyon kreyòl la pou ede w sou tèren an. Toujou verifye ak yon agwonòm oswa teknisyen lokal anvan w pran gwo desizyon oswa itilize pwodui chimik.",
+    "sources": [
+      "Manuel d'agronomie tropicale appliquée à l'agriculture haïtienne (GRET/FAMV, 1990)",
+      "Agrodok 28 : Identification des dégâts causés aux cultures par les maladies, les animaux nuisibles et les carences minérales (Agromisa/CTA, 2004)",
+      "Agrodok 30 : La protection non chimique des cultures (Agromisa/CTA, 2007)",
+      "Agrodok 2 : Gérer la fertilité du sol (Agromisa/CTA, 2005)"
+    ]
+  },
+  "regions": [
+    {
+      "id": "nord",
+      "ht": "Rejyon Nò",
+      "saisons": "4 saisons: petite saison des pluies avril-mai, grande saison septembre-décembre; mois le plus sec: juillet",
+      "pluie_an_mm": null,
+      "note": "Est de la plaine du Nord plus sec (1120 mm à Ouanaminthe). Une des régions les moins touchées par les cyclones.",
+      "cyclones": "faible",
+      "p": "34",
+      "saisons_ht": "Rejyon Nò a gen 4 sezon : yon ti sezon lapli vè avril–me, yon gwo sezon lapli vè septanm–desanm, epi jiyè se mwa ki pi sèk la.",
+      "note_ht": "Lès plèn Nò a pi sèk (anviwon 1 120 mm lapli nan Wanament), e se youn nan rejyon siklòn yo pa souvan frape twòp.",
+      "cyclones_ht": "fèb"
+    },
+    {
+      "id": "nord_ouest",
+      "ht": "Nòdwès",
+      "saisons": "Saisons peu distinctes (faibles pluies toute l'année)",
+      "pluie_an_mm": 800,
+      "note": "Une des régions les plus sèches; 590 mm au Môle St-Nicolas, parfois <300 mm.",
+      "cyclones": null,
+      "p": "34",
+      "saisons_ht": "Nan Nòdwès, sezon yo pa make twò klè : gen ti lapli ki tonbe tout long ane a (anviwon 800 mm an mwayèn).",
+      "note_ht": "Se youn nan rejyon ki pi sèk nan peyi a : anviwon 590 mm nan Mòlsennikola, e pafwa mwens pase 300 mm nan ane ki pi sèk yo.",
+      "cyclones_ht": null
+    },
+    {
+      "id": "haute_artibonite_plateau",
+      "ht": "Plato Santral ak Wo Latibonit",
+      "saisons": "2 saisons: pluvieuse avril-mai à octobre (recul en juillet), sèche novembre-mars",
+      "pluie_an_mm": 1500,
+      "note": "Dépasse 2 m dans certains secteurs (Mirebalais). Région la plus continentale.",
+      "cyclones": null,
+      "p": "35",
+      "saisons_ht": "Gen 2 gwo sezon : sezon lapli a ki kòmanse vè avril–me rive oktòb (souvan ak yon ti bès lapli nan mwa jiyè), epi sezon sèch la ki dire soti novanm rive mas.",
+      "note_ht": "Lapli a alantou 1 500 mm/an, men li ka depase 2 m nan kèk kote tankou Mibalè, paske se rejyon ki pi lwen lanmè a.",
+      "cyclones_ht": null
+    },
+    {
+      "id": "basse_artibonite",
+      "ht": "Ba Latibonit",
+      "saisons": "2 saisons, très sèche",
+      "pluie_an_mm": 520,
+      "note": "520 mm à Gonaïves. Abritée des alizés.",
+      "cyclones": null,
+      "p": "35",
+      "saisons_ht": "Gen 2 sezon e klima a trè sèk (anviwon 520 mm lapli pa ane).",
+      "note_ht": "Nan Gonayiv li resevwa anviwon 520 mm lapli, paske mòn yo pwoteje l e van alize yo pa soufle fò sou li.",
+      "cyclones_ht": null
+    },
+    {
+      "id": "port_au_prince_cul_de_sac",
+      "ht": "Pòtoprens ak Kildesak",
+      "saisons": "4 saisons: pluies de mars-avril à début juin, petite sécheresse juin-juillet, pluies août-octobre (les plus fortes)",
+      "pluie_an_mm": null,
+      "note": "Étang Saumâtre: 500-600 mm/an; sommets du massif de la Selle: près de 3 m.",
+      "cyclones": null,
+      "p": "35",
+      "saisons_ht": "Gen 4 sezon : lapli soti mas–avril rive kòmansman jen, yon ti sechrès jen–jiyè, epi gwo lapli yo soti out rive oktòb.",
+      "note_ht": "Kantite dlo a varye anpil selon altitid la : 500–600 mm/an bò Etan Somat, men prèske 3 m sou tèt mòn Lasèl.",
+      "cyclones_ht": null
+    },
+    {
+      "id": "sud_est",
+      "ht": "Sidès",
+      "saisons": "4 saisons: pluies avril-mai et août-octobre; sécheresse d'été peu marquée",
+      "pluie_an_mm": null,
+      "note": "Sommets > 2 m. Souvent touché par les cyclones.",
+      "cyclones": "fort",
+      "p": "36",
+      "saisons_ht": "Gen 4 sezon : lapli vè avril–me ak out–oktòb, ak yon sechrès ete ki pa twò rèd.",
+      "note_ht": "Sou tèt mòn yo lapli a depase 2 m, e siklòn yo souvan frape rejyon sa a.",
+      "cyclones_ht": "fò"
+    },
+    {
+      "id": "sud_ouest_caraibe",
+      "ht": "Sidwès (Okay)",
+      "saisons": "Pluvieuse avril-novembre (baisse juin-juillet); 4 mois secs décembre-mars",
+      "pluie_an_mm": 2010,
+      "note": "Les Cayes: 2010 mm/an, records >3 m. Souvent touché par les cyclones.",
+      "cyclones": "fort",
+      "p": "36",
+      "saisons_ht": "Sezon lapli a dire soti avril rive novanm (ak yon ti bès jen–jiyè), epi gen 4 mwa sèch soti desanm rive mas.",
+      "note_ht": "Nan Okay lapli a alantou 2 010 mm/an (ak rekò ki pase 3 m), e siklòn yo souvan frape zòn sa a.",
+      "cyclones_ht": "fò"
+    },
+    {
+      "id": "sud_ouest_jeremien",
+      "ht": "Jeremi / Grandans",
+      "saisons": "Rythme proche de Port-au-Prince, saisons moins contrastées",
+      "pluie_an_mm": null,
+      "note": "Légèrement abritée des vents pluvieux.",
+      "cyclones": null,
+      "p": "36",
+      "saisons_ht": "Ritm sezon yo pwòch Pòtoprens, men diferans ant sezon lapli ak sezon sèch la pa twò rèd.",
+      "note_ht": "Zòn sa a yon ti jan pwoteje kont gwo van lapli yo.",
+      "cyclones_ht": null
+    }
+  ],
+  "climat_regles": [
+    {
+      "id": "alt_temp",
+      "texte": "La température baisse d'environ 1 °C tous les 150 à 200 m d'altitude.",
+      "p": "33",
+      "texte_ht": "Lè w ap monte nan mòn, tanperati a gen tandans bese anviwon 1 °C chak 150 a 200 m wotè."
+    },
+    {
+      "id": "semis_precoce",
+      "texte": "Environ une année sur deux, la sécheresse d'hiver se prolonge et les pluies de printemps arrivent en mai. Un semis fait après une petite pluie précoce échoue souvent et doit être refait: attendre que la saison soit installée.",
+      "p": "33",
+      "texte_ht": "Pa prese mete grenn nan tè le pli vit ou wè yon premye ti lapli ! Apeprè yon ane sou de, sechrès ivè a renmen trennen epi gwo lapli prentan an rive vè me. Si w simen twò bonè, grenn yo souvan pa leve byen oswa yo mouri, epi w ap oblije rekòmanse : tann sezon an byen chita anvan w simen."
+    },
+    {
+      "id": "temp_saisons",
+      "texte": "Saison très chaude de mars à novembre (pic juillet-août); moins chaude de décembre à février. Écart jour/nuit (10-12 °C) > écart entre mois.",
+      "p": "33",
+      "texte_ht": "Chalè a wo anpil soti mas rive novanm (ak pi gwo chalè nan jiyè–out), epi li pi dous soti desanm rive fevriye. Epitou, diferans tanperati ant lajounen ak lannwit (10–12 °C) pi gwo pase diferans ki genyen ant mwa yo."
+    }
+  ],
+  "eau_sol": [
+    {
+      "id": "rfu",
+      "texte": "La réserve facilement utilisable (RFU) vaut en général 1/2 à 2/3 de la réserve utile (RU) du sol. Les plantes souffrent avant que la RU soit vide.",
+      "p": "~250",
+      "texte_ht": "Imajine tè a tankou yon rezèvwa dlo : menm lè gen dlo toujou ladan l, plant lan pa ka rale tout dlo sa a fasil. Anjeneral, se sèlman anviwon mwatye rive de tyè (1/2 a 2/3) nan dlo tè a ka kenbe (RU) plant lan ka bwè san l pa fòse (RFU). Se poutèt sa plant yo ka deja kòmanse soufri anvan menm tè a parèt fin chèch nèt."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "mais",
+      "fr": "Maïs",
+      "ht": "Mayi",
+      "besoin_eau_mm_cycle": [
+        400,
+        700
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "sorgho",
+      "fr": "Sorgho",
+      "ht": "Pitimi (Sòg)",
+      "besoin_eau_mm_cycle": [
+        300,
+        650
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "riz",
+      "fr": "Riz",
+      "ht": "Diri",
+      "besoin_eau_mm_cycle": [
+        500,
+        800
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "haricot",
+      "fr": "Haricot",
+      "ht": "Pwa",
+      "besoin_eau_mm_cycle": [
+        250,
+        400
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "canne",
+      "fr": "Canne à sucre",
+      "ht": "Kann",
+      "besoin_eau_mm_cycle": [
+        1000,
+        1500
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "bananier",
+      "fr": "Bananier",
+      "ht": "Bannann",
+      "besoin_eau_mm_cycle": [
+        700,
+        1700
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "cafe_cacao",
+      "fr": "Caféier, cacaoyer",
+      "ht": "Kafe, Kakawo",
+      "besoin_eau_mm_cycle": [
+        800,
+        1200
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "coton",
+      "fr": "Coton",
+      "ht": "Koton",
+      "besoin_eau_mm_cycle": [
+        550,
+        950
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "tomate",
+      "fr": "Tomate",
+      "ht": "Tomat",
+      "besoin_eau_mm_cycle": [
+        300,
+        600
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "oignon",
+      "fr": "Oignon",
+      "ht": "Zonyon",
+      "besoin_eau_mm_cycle": [
+        350,
+        600
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "tabac",
+      "fr": "Tabac",
+      "ht": "Tabak",
+      "besoin_eau_mm_cycle": [
+        300,
+        500
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "pomme_de_terre",
+      "fr": "Pomme de terre",
+      "ht": "Pòmdetè",
+      "besoin_eau_mm_cycle": [
+        350,
+        700
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "patate_douce",
+      "fr": "Patate douce",
+      "ht": "Patat",
+      "besoin_eau_mm_cycle": [
+        450,
+        700
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "pratique": "Boutures plantées au sommet de grosses buttes pour garder les tubercules hors de l'eau.",
+      "statut_maladies_ht": "pou konplete (lòt sous)",
+      "pratique_ht": "Plante boutur yo sou tèt gwo bit pou dlo pa fè rasin ki bay patat yo pouri."
+    },
+    {
+      "id": "malanga",
+      "fr": "Malanga",
+      "ht": "Malanga",
+      "besoin_eau_mm_cycle": [
+        1400,
+        2000
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "mazombelle",
+      "fr": "Mazombelle",
+      "ht": "Mazonbèl",
+      "besoin_eau_mm_cycle": [
+        1750,
+        2500
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    },
+    {
+      "id": "manioc",
+      "fr": "Manioc",
+      "ht": "Manyòk",
+      "besoin_eau_mm_cycle": [
+        750,
+        1500
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "plantation": "Deux périodes, au début de chaque saison des pluies. Mars-avril: associé au maïs et au vigna. Novembre: associé à la patate douce.",
+      "pratique": "Toujours sur buttes (évite le pourrissement par excès d'eau, limite l'érosion).",
+      "source_plantation": "Camp-Louise, Plaine du Nord, p.~14",
+      "statut_maladies_ht": "pou konplete (lòt sous)",
+      "plantation_ht": "Gen de gwo peryòd plantasyon nan kòmansman chak sezon lapli : mas–avril (souvan asosye ak mayi ak pwa peyi/vigna) epi novanm (souvan asosye ak patat).",
+      "pratique_ht": "Toujou plante manyòk la sou bit : sa anpeche twòp dlo fè rasin li pouri epi sa pwoteje tè a kont ewozyon."
+    },
+    {
+      "id": "igname",
+      "fr": "Igname",
+      "ht": "Yanm",
+      "besoin_eau_mm_cycle": [
+        1000,
+        1500
+      ],
+      "source_eau": "Fig. 126, p.243",
+      "maladies": [],
+      "statut_maladies": "à compléter (autre source)",
+      "statut_maladies_ht": "pou konplete (lòt sous)"
+    }
+  ],
+  "dyagnostik_pwoblem": [
+    {
+      "id": "ensek_bwoye",
+      "kategori": "Ensèk",
+      "kategori_ht": "Ensèk ki manje fèy ak tij",
+      "pati_plant_lan": "Fèy, tij, grenn",
+      "sentom_ht": "Fèy yo gen twou oswa bò yo dechire, men rès fèy ki rete a toujou vèt e pa gen tach mawon ki mouri toutotou twou a. Pafwa fèy la wouze tankou yon ti boul oswa li gen ti galri k ap serpante anndan l (minèz), oubyen plant lan fennen paske yon cheni/vè manje anndan tij la.",
+      "tes_teren_ht": "Gade anba fèy yo ak yon ti loup, chèche ti kaka sèk tankou poud oswa grenn, epi graton tè a 6 cm pwofondè otou pye a paske anpil cheni kache anba tè lajounen. Si tij la fennen, fann li an de nan longè pou wè si gen yon vè anndan l.",
+      "aksyon_ak_prevansyon_ht": "Netwaye rès rekòt ak move zèb kote ensèk yo rete, ramase cheni yo alamen nan ti jaden, epi itilize ensektisid sèlman an dènye rekou (sitou pwodui ki pa touye ensèk zanmi tankou koksinèl).",
+      "source_agrodok": "Agrodok 28, Chap. 3 & Annexe 2 (p. 14–23, 65–67)"
+    },
+    {
+      "id": "ensek_sise_sev",
+      "kategori": "Ensèk",
+      "kategori_ht": "Ensèk ki souse sèv (piswon, mouch blan, trips, kokni)",
+      "pati_plant_lan": "Fèy, jèn boujon, fwi",
+      "sentom_ht": "Fèy yo wouze anndan, defòme oswa gen yon ti kouch ajan/gri (trips). Sou fèy ak branch yo ka gen ti kokiy plat ki kole (kokni) oswa ti ensèk mou (piswon), epi yon kouch nwa tankou swi (fimizaj) ki pouse sou likid sik ensèk sa yo kite.",
+      "tes_teren_ht": "Vire fèy yo gade anba yo, sitou bò gwo venn lan ak sou jèn pwent yo. Pou kokni ki gen kokiy di, peze pwent yon kreyon sou li : si gen yon ti likid ki soti, ensèk la vivan toujou.",
+      "aksyon_ak_prevansyon_ht": "Siveye yo bonè paske yo miltipliye 80 a 150 fwa pa mwa epi yo transmèt viris. Pwoteje pepinyè yo, netwaye move zèb toutotou jaden an, epi evite flite ensektisid fò san rezon ki touye ensèk zanmi yo.",
+      "source_agrodok": "Agrodok 28, Chap. 3 & Annexe 2 (p. 17–21, 67)"
+    },
+    {
+      "id": "akaryen_tik",
+      "kategori": "Akaryen",
+      "kategori_ht": "Akaryen / Tik wouj oswa jòn (8 pat)",
+      "pati_plant_lan": "Fèy (anba), boujon, fwi",
+      "sentom_ht": "Fèy yo vin jòn, tache oswa gen ti bout rugozite, epi nan ka grav tout fèy la seche epi tonbe. Pafwa gen yon ti fil tankou twal arenyen tou piti anba fèy la.",
+      "tes_teren_ht": "Akaryen yo mezire mwens pase 1 mm (0,1–0,8 mm) : gade anba fèy la toupre ke a ak gwo venn yo ak yon loup pou wè ti pwen jòn-wouj oswa blan k ap mache dousman.",
+      "aksyon_ak_prevansyon_ht": "Atansyon : ensektisid òdinè yo PA touye akaryen (yo gen 8 pat, se pa ensèk), okontrè yo touye ensèk ki manje akaryen yo epi fè tik yo eksploze ! Sèvi ak yon akarisid spesifik oswa souf si sa nesesè.",
+      "source_agrodok": "Agrodok 28, Chap. 4 (p. 24–26)"
+    },
+    {
+      "id": "maladi_chanpiyon",
+      "kategori": "Chanpiyon",
+      "kategori_ht": "Maladi chanpiyon (lawouj, mildiou, oyidyòm, pouri sèk)",
+      "pati_plant_lan": "Fèy, tij, rasin, fwi",
+      "sentom_ht": "Tach wonn oswa oval ki gen mitan l mouri (mawon) ak sèk konsantrik toutotou l, poud blan sou fèy la (oyidyòm), mwazi anba fèy la (mildiou), oswa ti poud mawon-zoranj (lawouj). Sou rasin oswa baz tij la, li bay pouri sèk ak ti fil blan tankou koton.",
+      "tes_teren_ht": "Mete yon moso fèy ki malad nan yon sachè plastik oswa yon bwat ak koton imid pandan kèk jou : si se yon chanpiyon, yon ti mizi/fil blan ap parèt sou tach la.",
+      "aksyon_ak_prevansyon_ht": "Chwazi varyete ki reziste, trete semans yo anvan w simen, amelyore drenaj tè a pou dlo pa rete kanpe, koupe epi boule pati ki malad yo, epi flite fonjisid (ki mache pi byen an prevansyon).",
+      "source_agrodok": "Agrodok 28, Chap. 5.1 & Annexe 2 (p. 27–34, 66)"
+    },
+    {
+      "id": "maladi_bakteri",
+      "kategori": "Bakteri",
+      "kategori_ht": "Maladi bakteri (pouri imid, tach angilè, flètris)",
+      "pati_plant_lan": "Fèy, tij, fwi, tibèkil",
+      "sentom_ht": "Tach ki gen kwen angilè (ki swiv venn fèy yo) epi ki parèt mouye oswa lwil anba fèy la anvan yo vin jòn e seche. Sou tij oswa tibèkil, li bay yon pouri mouye ki santi move epi plant lan fennen toudenkou.",
+      "tes_teren_ht": "Tès dlo klè : koupe yon ti moso tij oswa fèy ki malad epi tranpe l nan yon vè oswa boutèy transparan ak dlo pwòp. Si dlo a vin twoub apre anviwon 1 èdtan ak yon likid gluan k ap koule soti nan plant lan, se yon bakteri.",
+      "aksyon_ak_prevansyon_ht": "Fonjisid òdinè pa gen efè sou bakteri (sèl pwodui ki gen kwiv ede frene yo). Rache epi detwi pye ki malad (tankou maladi Moko nan bannann), dezenfekte kouto/zouti yo, fè wotasyon kilti, epi tranpe grenn tomat/piman 30 minit nan dlo cho 50–56 °C anvan simaye.",
+      "source_agrodok": "Agrodok 28, Chap. 5.2 (p. 35–39)"
+    },
+    {
+      "id": "maladi_viris",
+      "kategori": "Viris",
+      "kategori_ht": "Maladi viris (mozayik, fèy frize, plant ki rete kout)",
+      "pati_plant_lan": "Tout plant lan (sitou jèn fèy ak tèt)",
+      "sentom_ht": "Desen mozayik (melanj vèt klè ak vèt fonse oswa jòn) sou fèy yo san tisi mouri, fèy ki tòde, frize oswa ki vin mens tankou zèb, branch ki pouse an touf (balè sòsyè), ak plant ki rete kout (nanism). Souvan gen kèk pye nan jaden an ki rete nòmal.",
+      "tes_teren_ht": "Pa gen tès senp nan jaden : si w bay angrè fèy ak pwodui kont nematòd epi plant lan pa amelyore ditou, se prèske sèten se yon viris.",
+      "aksyon_ak_prevansyon_ht": "Pa gen okenn pwodui chimik ki ka geri yon plant ki gen viris ! Rache epi boule pye ki malad yo touswit pou l pa kontamine lòt yo, sèvi ak boutur ak semans ki pwòp (sètifye), plante varyete reziste, epi kontwole ensèk ki pote viris la (piswon, mouch blan).",
+      "source_agrodok": "Agrodok 28, Chap. 5.3 (p. 39–42)"
+    },
+    {
+      "id": "nematod_rasin",
+      "kategori": "Nematòd",
+      "kategori_ht": "Nematòd (ti vè mikwoskopik nan rasin)",
+      "pati_plant_lan": "Rasin, epi tout plant lan",
+      "sentom_ht": "Kèk zòn nan jaden an gen plant ki rete kout, ki pal/jòn, ki fennen vit lè solèy cho (menm lè tè a imid), epi fèy yo tonbe twò bonè. Lè w rache pye a, rasin yo gen ti boul/gal (1 a 20 mm) oswa tach pouri.",
+      "tes_teren_ht": "Rache yon pye ki malad epi gade rasin yo : si w wè ti boul (nodosite) sou rasin yon plant ki pa legiminè — oswa si boul la pa koulè vyolèt anndan l sou legiminè — se nematòd. Yo renmen tè sab ak tanperati 28–30 °C.",
+      "aksyon_ak_prevansyon_ht": "Fè wotasyon kilti (pa mete menm kilti sansib la sou menm tè a plis pase yon fwa chak 3 an), rache move zèb yo, netwaye zouti ak soulye ki sot nan tè kontamine, epi pou bannann tranpe chouk la nan dlo cho a 55 °C anvan plante.",
+      "source_agrodok": "Agrodok 28, Chap. 6 & Annexe 2 (p. 43–46, 64)"
+    },
+    {
+      "id": "karans_fey_granmoun",
+      "kategori": "Karans nitritif",
+      "kategori_ht": "Mank angrè ki parèt sou VYE FÈY anba yo (N, P, K, Mg)",
+      "pati_plant_lan": "Vye fèy anba yo an premye",
+      "sentom_ht": "Eleman sa yo deplase nan plant lan : lè tè a manke yo, plant lan rale yo nan vye fèy anba yo pou l bay jèn fèy anlè yo. Azòt (N) : tout plant lan vin vèt pal/jòn. Fosfò (P) : plant lan rete kout ak fèy vèt fonse/vyolèt. Potasyòm (K) : pwent ak bò vye fèy yo vin jòn epi boule mawon. Manyezyòm (Mg) : bann jòn ant venn vye fèy yo (venn yo rete vèt).",
+      "tes_teren_ht": "Gade si pwoblèm nan kòmanse sou vye fèy anba yo pandan jèn fèy anlè yo toujou vèt. Epitou verifye pH tè a : si tè a twò asid (< 5) oswa twò alkalin (> 7), plant lan pa ka absòbe fosfò a menm si l nan tè a.",
+      "aksyon_ak_prevansyon_ht": "Bay angrè adapte (urée/silfat amonyòm pou N, superfosfat pou P, silfat potasyòm oswa sann bwa pou K, dolomit pou Mg). Nan tè ki gen anpil lapli, separe angrè a an 2 oswa 3 fwa pou lapli pa lave l.",
+      "source_agrodok": "Agrodok 28, Chap. 7 & Annexe 3 (p. 47–52, 70–73)"
+    },
+    {
+      "id": "karans_jen_fey",
+      "kategori": "Karans nitritif",
+      "kategori_ht": "Mank eleman ki parèt sou JÈN FÈY anlè yo ak fwi (Ca, Fe, B, Zn)",
+      "pati_plant_lan": "Jèn fèy anlè yo, pwent kwasans, fwi",
+      "sentom_ht": "Eleman sa yo pa ka deplase soti nan vye fèy al nan jèn fèy : Fè (Fe) : jèn fèy yo vin jòn nèt ak ti venn vèt fen. Kalsyòm (Ca) : pwent jèn fèy yo wouze/mouri epi pwent anba fwi tomat la pouri nwa (pourriture apicale). Zenk (Zn) : ti fèy tou piti an touf (rozèt). Bò (B) : jèn fèy epè/defòme epi fwi yo fann oswa gen liyèj anndan yo.",
+      "tes_teren_ht": "Verifye si jèn fèy anlè yo atake pandan vye fèy anba yo rete bèl. Souvan se pa paske tè a vid, men paske pH tè a twò wo (> 7) ki bloke fè ak zenk, oswa awozaj la iregilye (ki bloke kalsyòm nan tomat).",
+      "aksyon_ak_prevansyon_ht": "Wouze regilyèman (pou kalsyòm), mete lacho/dolomit si tè a twò asid, epi pou oligo-eleman (Fe, Zn, B), flite yon ti solisyon angrè fèy byen dilye bonè nan maten oswa ta nan apremidi (pa flite anba gwo solèy).",
+      "source_agrodok": "Agrodok 28, Chap. 7 & Annexe 3 (p. 48–52, 74–77)"
+    },
+    {
+      "id": "pwoblem_dlo_klima_te",
+      "kategori": "Klima ak Dlo",
+      "kategori_ht": "Pwoblèm dlo, solèy, ewozyon oswa move itilizasyon pwodui",
+      "pati_plant_lan": "Tout plant lan, fwi, zòn spesifik nan jaden",
+      "sentom_ht": "Fwi tomat oswa piman ki fann (variyasyon dlo twò brital), plak jòn/di sou kote fwi a kote solèy la frape (kou solèy), fèy ki boule (twòp angrè oswa pestisid twò konsantre), oswa plant ki jòn nan yon pati jaden ki rete nan dlo (tè a toufe, rasin yo pa gen oksijèn).",
+      "tes_teren_ht": "Gade si pwoblèm nan frape plizyè espès plant diferan nan menm kwen jaden an (pa egzanp nan yon fon ki kenbe dlo, oswa kote yo te kòmanse flite pwodui) : yon parazit raman atake plizyè fanmi plant diferan an menm tan.",
+      "aksyon_ak_prevansyon_ht": "Espase awozaj yo si tè a twò mouye, sakle bit yo apre inondasyon pou tè a ka respire, mete lonbraj oswa payaj, epi toujou respekte dòz ak netwayaj ponp flite yo (yon rès èbisid nan ponp lan ka boule tout rekòt la).",
+      "source_agrodok": "Agrodok 28, Chap. 8 (p. 54–56)"
+    }
+  ],
+  "pratik_pwoteksyon_san_pwodui_chimik": [
+    {
+      "id": "pwoteksyon_ekilib_ensek",
+      "kategori": "Ensèk ak Akaryen",
+      "tit_ht": "Pwoteje ensèk zanmi yo (predatè ak parazit) olye w flite san reflechi",
+      "objektif_ht": "Anpeche ravageurs yo fè gwo eksplozyon lè pwodui chimik touye lènmi natirèl yo.",
+      "metod_teren_ht": "Enspekte jaden an 1 fwa pa semèn (nan zigzag), idantifye si w wè arenyen, koksinèl, gèp predatè oswa mouch parazit, epi konpare kantite ravageurs ak lènmi natirèl yo. Pa flite pwodui chimik touswit nan kòmansman sezon an : arenyen, koksinèl ak gèp yo pi frajil fas ak pwodui chimik pase ensèk nuizib yo, epi yo miltipliye rapid lè yo gen pwoteksyon. Ou ka menm konstwi ti nich/abri ak ti moso banbou oswa wozo (20–25 cm, bouchen ak labou nan yon bout epi kouvri ak plastik/metal, ak lakòl sou kòd la pou foumi pa monte) pou atire gèp predatè ki chase cheni.",
+      "limit_ak_prekosyon_ht": "Pwodui chimik ki gen gwo aksyon ka kraze balans natirèl la pou tout rès sezon an epi fè ravageurs yo devlope rezistans. Menm kèk ekstrè plant (tankou lwil maskriti oswa ji tabak ki gen nikotin) toksik pou moun, bèt ak ensèk zanmi.",
+      "source_agrodok": "Agrodok 30, Chap. 1, 2 & 4 (p. 8–10, 19–25, 42–50)"
+    },
+    {
+      "id": "biodiversite_asosyasyon_wotasyon",
+      "kategori": "Biodivèsite ak Tè",
+      "tit_ht": "Kilti asosye, plant pyèj/repouse ak wotasyon kilti",
+      "objektif_ht": "Koupe chèn manje ravageurs yo, bloke spò maladi nan lè a, epi diminye maladi ki nan tè a.",
+      "metod_teren_ht": "Evite mete menm kilti a sou menm tè a plis pase yon fwa chak 3 an, epi pa mete de kilti menm fanmi youn dèyè lòt (pa egzanp tomat dèyè pòmdetè, berejen oswa piman). Pratike kilti asosye (an liy altène oswa bann altène, tankou mayi ak pwa/legiminè ki fikse azòt) pou itilize limyè ak tè a pi byen tout pandan w diminye atak ensèk ak ewozyon sou pant. Mete plant repouse oswa pyèj (pa egzanp koreyand/pèsi ki ede repouse mouch blan ki pote viris tomat, oswa plant bò jaden kòm brise-van ak refij pou lènmi natirèl).",
+      "limit_ak_prekosyon_ht": "Kilti asosye ka rann travay ak machin pi difisil, epi fè atansyon pou de kilti yo pa fè twòp konpetisyon pou dlo oswa limyè. Veye tou pou plant bò jaden yo pa vin yon kachèt pou ravageurs.",
+      "source_agrodok": "Agrodok 30, Chap. 3, 4 & 5 (p. 27–38, 44, 55–60)"
+    },
+    {
+      "id": "ijyen_semans_rezidi_fertilizasyon",
+      "kategori": "Prevansyon Maladi",
+      "tit_ht": "Semans pwòp, jesyon rès rekòt, payaj ak bon balans angrè",
+      "objektif_ht": "Elimine sous enfeksyon yo depi nan kòmansman epi fè plant lan pi solid kont maladi ak ensèk.",
+      "metod_teren_ht": "Toujou sèvi ak grenn, boutur, reyon oswa tibèkil ki pwòp e ki soti sou pye ki pa malad ; rekòlte semans sèlman sou pye ki byen pwòp. Retire epi detwi oswa antere byen lwen rès rekòt ki enfekte ak maladi kontajye, epi netwaye zouti, soulye ak dlo koule pou pa pote maladi tè soti nan yon parcel al nan yon lòt. Kouvri tè a (payaj oswa plant kouvèti) kont ewozyon ak chalè, epi bay angrè balanse : twòp azòt (N) fè plant lan pouse twò vit ak fèy twò sansib/dense, alòske fosfò (P) ak potasyòm (K) ede plant lan reziste pi byen.",
+      "limit_ak_prekosyon_ht": "Si rès rekòt yo pa gen anpil ravageurs men yo gen anpil lènmi natirèl, kite yo nan jaden an ka pi itil. Nan zòn ki gen anpil lapli, fè atansyon pou densite plantasyon an pa twò wo pou lè sikile epi imidite pa rete kole sou fèy yo.",
+      "source_agrodok": "Agrodok 30, Chap. 3, 4 & 5 (p. 35–38, 45, 52–62)"
+    },
+    {
+      "id": "lit_maladi_te_solarisasyon",
+      "kategori": "Maladi Tè",
+      "tit_ht": "Wotasyon long, pòt-grèf reziste, konpòs/mikwo-òganis benefik ak solarizasyon",
+      "objektif_ht": "Bese kantite mikwo-òganis maladi ki kache anba tè a (tankou flètris bakteri Ralstonia).",
+      "metod_teren_ht": "Pou maladi tè tankou flètris bakteri sou tomat oswa pòmdetè, fè wotasyon ak omwen 2 a 3 kilti ki pa sansib (tankou sereyal, zonyon, lay, chou oswa pwa/legiminè ki pa pistach). Grefe yon varyete sansib sou yon pòt-grèf ki reziste, oswa itilize mikwo-òganis benefik (tankou Trichoderma oswa konpòs byen dekonpoze) pou pwoteje rasin yo. Pou ti espas tankou pepinyè : travay tè a 15–25 cm pwofondè, wouze l byen, epi kouvri l ak yon plastik transparan oswa nwa anba solèy (solarizasyon) pou chalè a touye anpil chanpiyon, bakteri ak grenn move zèb.",
+      "limit_ak_prekosyon_ht": "Maladi tè yo ka rete dòmi nan tè a pandan lontan epi gaye dousman atravè tè ki kole sou zouti oswa dlo awozaj. Solarizasyon mande anpil travay/manyen e li pi apwopriye pou ti sifas tankou pepinyè.",
+      "source_agrodok": "Agrodok 30, Chap. 5 (p. 58–62)"
+    },
+    {
+      "id": "jesyon_move_zeb_ak_parazit",
+      "kategori": "Move Zèb",
+      "tit_ht": "Fo kabann semans, pa remonte grenn fon, pwòpte semans ak kontwòl plant parazit (Striga)",
+      "objektif_ht": "Redui konpetisyon move zèb yo pou dlo, limyè ak angrè, epi anpeche grenn gaye.",
+      "metod_teren_ht": "Preparasyon fo kabann semans : prepare tè a san w pa simen touswit, kite grenn move zèb yo leve nan 2 premye cm tè a, epi rache/koupe yo anvan w simen. Lè w ap sarkle yon kilti ki deja leve, evite fouye twò fon pou w pa remonte grenn move zèb ki anba tè vin fèmen dlo/limyè pou yo leve ; simen an liy pou fasilite zouti manyèl. Netwaye grenn yo byen (pou pa pote move zèb oswa grenn parazit piti tankou Striga), rache plant parazit yo anvan yo fè grenn, epi sèvi ak kilti pyèj oswa plante pi fon nan twou (≈ 15 cm) kote sa aplike.",
+      "limit_ak_prekosyon_ht": "Move zèb perèn (ki gen rizòm, rasin oswa tibèkil anba tè) mande plizyè pasaj pandan sezon an pou fatige rezèv anba tè yo. Ensèktisid ka fè mal lè yo touye ensèk ki manje plant parazit yo.",
+      "source_agrodok": "Agrodok 30, Chap. 6 & 7 (p. 63–81)"
+    },
+    {
+      "id": "chan_lekol_peyizan_cep",
+      "kategori": "Aprantisaj Kominotè",
+      "tit_ht": "Chan Lekòl Peyizan (CEP / Farmer Field Schools) ak tès an ti gwoup",
+      "objektif_ht": "Ranfòse obsèvasyon ak desizyon peyizan yo sou tèren an atravè pratik chak semèn.",
+      "metod_teren_ht": "Reyini yon gwoup peyizan (souvan anviwon 20–25 moun, separe an ti gwoup 4–5) chak semèn pandan tout yon sezon sou yon parcel etid ansanm ak yon animatè/teknisyen. Fè obsèvasyon nan jaden an, mezire kwasans kilti a, analize agro-ekosistèm nan (sa ki ede ak sa ki fè mal), gade konpòtman ensèk nan bokal, epi fè analiz ekonomik ak ti esè konparezon anvan w aplike an gran echèl.",
+      "limit_ak_prekosyon_ht": "Pa gen yon sèl resèt majik ki mache toupatou : desizyon yo dwe baze sou obsèvasyon lokal chak semèn ak mwayen/men-dèv ki disponib.",
+      "source_agrodok": "Agrodok 30, Chap. 1, 2 & 8 (p. 12–13, 23, 82–90)"
+    }
+  ],
+  "jesyon_fetilite_te": [
+    {
+      "id": "payaj_paillage",
+      "kategori": "Pratik Kiltiral",
+      "tit_ht": "Payaj (Kouvri tè a ak matyè òganik)",
+      "objektif_ht": "Amelyore enfiltrasyon dlo, pwoteje tè a kont ewozyon (dlo ak van) ak chalè, epi konsève imidite ak matyè òganik.",
+      "metod_ak_chif_ht": "Mete yon kouch pay, fèy oswa rès plant anvan sezon lapli a kòmanse (tè a dwe prèske kache nèt, men pa twò epè pou jèn plant yo ka pèse). Payaj kenbe tanperati tè a alantou 25–30 °C olye de 40–45 °C sou tè toutouni, epi li rann angrè fosfat yo pi efikas lè l anpeche yo kole sou patikil tè a.",
+      "limit_ak_prekosyon_ht": "Ka favorize kalmason oswa tèmit nan zòn semi-imid, ak cheni minez si w itilize tij mayi, pitimi, kann oswa koton san wotasyon kilti.",
+      "source_agrodok": "Agrodok 2, Chap. 3 (p. 15–17)"
+    },
+    {
+      "id": "angre_vet",
+      "kategori": "Pratik Kiltiral",
+      "tit_ht": "Angrè vèt (Paillis vivant / plant ki fikse azòt)",
+      "objektif_ht": "Fikse azòt nan lè a (legiminè), anpeche lapli lave eleman nitritif yo, amelyore estrikti tè a epi ogmante matyè òganik.",
+      "metod_ak_chif_ht": "Itilize plant ki kouvri tè a vit ak rasin pwofon tankou Crotalaria juncea, Sesbania aculeata, pwa peyi/dolik (Vigna unguiculata), Vigna mungo, Vigna radiata, oswa Mucuna (egzanp ansanm ak mayi). Anfoui plant ki jèn e gen anpil dlo omwen 2 mwa anvan w simen ; si plant yo granmoun e di (pou ogmante matyè òganik), anfoui yo omwen 5 a 6 semèn anvan w simen pou evite imobilizasyon azòt.",
+      "limit_ak_prekosyon_ht": "Mande anpil travay alamen pou anfoui l ; pa apwopriye pou zòn sèk paske l fè konpetisyon pou dlo ak kilti prensipal la.",
+      "source_agrodok": "Agrodok 2, Chap. 4 (p. 18–21)"
+    },
+    {
+      "id": "kilti_asosye_jachere",
+      "kategori": "Pratik Kiltiral",
+      "tit_ht": "Kilti asosye ak jachè vèt (Mucuna, pwa kongo)",
+      "objektif_ht": "Itilize limyè, dlo ak eleman nitritif nan diferan pwofondè tè a, separe risk move rekòt, epi retabli fètilite tè a pi vit.",
+      "metod_ak_chif_ht": "Asosye sereyal (mayi, pitimi) ak legiminè/pwa : planifye dat simaye yo selon si w vle azòt ak fosfò pwa a sèvi kilti asosye a (si pwa a mi anvan) oswa kilti k ap vini apre a. Nan jachè vèt, Mucuna utilis ede toufe move zèb Imperata cylindrica, epi pwa kongo (Cajanus cajan) retabli tè a tout pandan l bay rekòt.",
+      "limit_ak_prekosyon_ht": "Gwo dansite plantasyon ka rann saklaj ak kontwòl maladi pi difisil ; evite boule rès jachè yo (brûlis) paske dife a fè azòt (N) ak souf (S) evapore nan lè a.",
+      "source_agrodok": "Agrodok 2, Chap. 2.3, 5 & 6 (p. 12–13, 22–26)"
+    },
+    {
+      "id": "agroforestri",
+      "kategori": "Pratik Kiltiral",
+      "tit_ht": "Agroforestri (Brise-van, pyebwa lonbraj ak kilti an bann / haies)",
+      "objektif_ht": "Sèvi kòm 'ponp eleman nitritif' nan pwofondè tè a, bloke van ak ewozyon sou pant, epi bay payaj, fouraj ak bwa.",
+      "metod_ak_chif_ht": "Brise-van dwe pèmeyab (pa tankou yon miray) pou evite toubiyon van. Nan kilti an bann/haies (Leucaena, Gliricidia, Crotalaria, Tephrosia, Calliandra/Sesbania) : plante ranje yo a 2–4 m epi pye yo a 0,5 m ; taye yo a 0,5–1 m wotè nan kòmansman lapli pou mete fèy yo kòm payaj, epi taye rasin yo vè 50 cm si nesesè. Sou pant rèd, suiv koub nivo yo.",
+      "limit_ak_prekosyon_ht": "Si w pa taye pyebwa yo a tan, y ap fè konpetisyon pou limyè, dlo ak angrè ak kilti a ; pa taye plant kouvèti yo pi ba pase 20 cm.",
+      "source_agrodok": "Agrodok 2, Chap. 7 (p. 27–35)"
+    },
+    {
+      "id": "konpos_metod_indore",
+      "kategori": "Angrè Òganik",
+      "tit_ht": "Konpòs (Metòd Indore ak règ imidite/tanperati)",
+      "objektif_ht": "Transfòme rès plant ak fimye an angrè rich, detwi grenn move zèb ak maladi atravè chalè, epi amelyore kapasite tè a kenbe dlo (CEC).",
+      "metod_ak_chif_ht": "Bati pil la sou 10–20 cm branch bwa pou lè sikile, epi altène 7 fwa : matyè vejetal brüt (10–15 cm), matyè fennen imid (7–8 cm), fimye (5 cm), mouye ak pipi/tè/sann oswa chabon pile, jiska 1,3–1,5 m wotè (lajè 1–2,5 m). Pwopòsyon : ≈ 1 pati fimye pou 3 pati dechè plant (≤ 10 % bwa di koupe < 20 cm). Imidite tankou yon eponj mouye ki tòde ; tanperati mitan an monte a 60–70 °C. Vire pil la apre 2 semèn, ankò apre 2 semèn, epi l ap pare nan ≈ 3 mwa.",
+      "limit_ak_prekosyon_ht": "Mande anpil travay ; nan zòn/sezon sèk mete l nan yon twou 60–70 cm pwofondè pou kenbe imidite, men nan zòn/sezon lapli fè l anlè tè anba abri pou dlo pa neye l.",
+      "source_agrodok": "Agrodok 2, Chap. 9 (p. 37–42)"
+    },
+    {
+      "id": "konsèvasyon_fimye",
+      "kategori": "Angrè Òganik",
+      "tit_ht": "Konsèvasyon ak vyeyisman fimye (Box, pil fimye, kòn fimye)",
+      "objektif_ht": "Evite fimye fre boule plant yo oswa vòlè azòt tè a (imobilizasyon), epi anpeche lapli lave azòt ak potasyòm.",
+      "metod_ak_chif_ht": "1) Box nan etabl : mete pay/fèy chak jou anba bèt yo jiska 2 m wotè (pare nan 3–4 mwa, melanje kouch yo anvan w gaye l). 2) Pil fimye (bon pou zòn imid) : netwaye chak 2 jou, anpile 1,5–2 m wotè × 2 m lajè anba abri epi kouvri ak tè. 3) Kòn fimye (zòn sèk) : sèk 1,5–2 m dyamèt, kouch 30 cm chak jou jiska 1,5 m wotè, kouvri kote yo ak tè glèz/fèy (pare nan 4–5 mwa).",
+      "limit_ak_prekosyon_ht": "Pa gaye fimye sou yon tè sèk lontan anvan w simen : kenbe l an pil nan jaden an epi melanje l ak tè a jis anvan w simen. Bon fimye mi gen koulè mawon fonse oswa nwa.",
+      "source_agrodok": "Agrodok 2, Chap. 10 (p. 43–48)"
+    },
+    {
+      "id": "angre_chimik_ak_chaj",
+      "kategori": "Angrè Chimik ak pH",
+      "tit_ht": "Bon itilizasyon angrè chimik (N, P, K) ak chaj (lacho / CaCO3)",
+      "objektif_ht": "Bay eleman nitritif rapid san boule semans yo, san gaspiyaj pa lesivaj, epi korije asidite tè a (pH < 5).",
+      "metod_ak_chif_ht": "Toujou konbine angrè chimik ak matyè òganik (sinon tè a ap apovri). Mete angrè omwen 5 cm lwen grenn yo (≥ 4 cm pou potasyòm). Azòt (Urée 45 % N ; AS 21 % N) : separe l an plizyè fwa epi anfoui l pou l pa evapore. Fosfò (SSP 8 % P ; TSP 22 % P ; DAP 23 % N / 21 % P) : mete l an liy oswa melanje ak matyè òganik lè w ap simen. Potasyòm (KCl 50 % K ; K2SO4 42 % K) : 1 fwa nan kòmansman sezon (evite KCl sou tè ajil lou). Chaj : pou netralize 100 kg AS fòk ≈ 110 kg CaCO3, e pou 100 kg Urée fòk ≈ 80 kg CaCO3 ; anfoui lacho a vè 30 cm pwofondè.",
+      "limit_ak_prekosyon_ht": "Anba pH 5, aliminyòm (Al) ak fè/manganèz (pH < 4,5) vin toksik pou rasin yo. Chaj koute chè epi li tanporè : itilize tou plant ki tolere asidite (manyòk, bannann, pwa peyi, pistach, mango, sitwon, zannanna).",
+      "source_agrodok": "Agrodok 2, Chap. 11 (p. 49–55)"
+    },
+    {
+      "id": "dyagnostik_te_teren",
+      "kategori": "Dyagnostik Tè",
+      "tit_ht": "Tès senp sou tèren : teksti tè a, estabilite agregan ak kouch enpèmeyab",
+      "objektif_ht": "Konnen kapasite tè a kenbe dlo ak angrè (CEC), risk kwout/ewozyon, ak pwofondè rasin yo ka desann.",
+      "metod_ak_chif_ht": "1) Tès teksti : mouye 1 gwo kiyè tè fen gout pa gout pou fè yon boul 2,5 cm : si l graj e pa ka fè kare = sab ; si l fè kare ak woulo men pa fè bag = limon / tè glèz (idéal) ; si l klere e fè bag san fann = ajil lou. 2) Estabilite agregan : mete ti boul tè nan yon bokal, make nivo a, vide dlo dousman sou bò vè a, tape bokal la : si tè a desann anpil anba mak la, estrikti a fèb e l ap fè kwout apre lapli. 3) Kouch di : si gen yon kouch ajil oswa wòch enpèmeyab a mwens pase 50 cm pwofondè, rasin yo ap bloke e dlo ap neye yo.",
+      "limit_ak_prekosyon_ht": "Tè sab (Arenosols) ak tè ajil wouj (Ferralsols) bezwen matyè òganik regilye pou kenbe angrè ; tè nwa ki fann nan sezon sèk (Vertisols) bezwen bon drenaj ak matyè òganik.",
+      "source_agrodok": "Agrodok 2, Chap. 13, 14 & Annexe 1 (p. 60–79)"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Image légère (plan B démo) : Gemini + fiches + météo + app. Pas de voix locale (Oswald/Fatiman), pas de torch.
+fastapi
+uvicorn
+python-multipart
+numpy
+onnxruntime        # diagnostic tomate (seulement si server/models/maladi_tomat.onnx existe)
+Pillow

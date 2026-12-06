@@ -1,0 +1,392 @@
+{
+  "lang": "ht",
+  "vèsyon": "1.0",
+  "tit": "Baz rechèch sou varyasyon lengwistik kreyòl ayisyen pou BèlRekòt",
+  "politik": "Rekonèt varyasyon yo san stigmatize moun; kenbe kreyòl ekri estanda BèlRekòt la nan repons yo. Pa dedui depatman yon moun apati yon sèl mo oswa yon sèl karakteristik lengwistik.",
+  "estanda_ekriti": "Òtograf ofisyèl kreyòl ayisyen an; varyasyon oral yo konsève kòm done rekonesans, pa kòm règ pou chanje òtograf entèfas la.",
+  "limit_rechèch": "Etid ki disponib yo dekri gwo zòn ak kèk varyab lengwistik, men yo pa bay yon atlas aktyalize ki valide chak fòm pou chak youn nan 10 depatman yo. Pa gen varyasyon vokabilè agrikòl rejyonal ki antre kòm reyalite verifye san prèv espesifik.",
+  "sous": [
+    {
+      "id": "apics_hc",
+      "tit": "APiCS Online — Survey chapter: Haitian Creole",
+      "url": "https://apics-online.info/surveys/49",
+      "sa_li_soutni": [
+        "Kreyòl ayisyen gen varyasyon rejyonal ak sosyal.",
+        "Diferans dyalektal yo pa anpeche konpreyansyon jeneral.",
+        "Gen karakteristik nò ak sid ki dokimante, tankou kèk estrikti posesif nan nò ak mak pliryèl nan sid."
+      ],
+      "limit": "Apèsi lengwistik; li pa yon sondaj resan pou chak depatman."
+    },
+    {
+      "id": "valdman_2015",
+      "tit": "Valdman, Villeneuve & Siegel (2015), On the influence of the standard norm of Haitian Creole on the Cap Haïtien dialect",
+      "url": "https://doi.org/10.1075/jpcl.30.1.01val",
+      "sa_li_soutni": [
+        "Etid sosyolengwistik sou varyasyon nan zòn Kap Ayisyen.",
+        "I/Y kòm varyant pwonon 3yèm pèsonn sengilye anfas li/l nan estanda a.",
+        "Kin a + pwonon kòm karakteristik nò a."
+      ],
+      "limit": "Etid la konsantre sou Kap Ayisyen ak zòn ki toupre l; pa jeneralize rezilta yo sou tout Nò a."
+    },
+    {
+      "id": "ueh_valdman",
+      "tit": "Laboratoire Langue, Société, Éducation — Études sur la variation linguistique du créole haïtien (Albert Valdman)",
+      "url": "https://langse.ueh.edu.ht/resumes-du-colloque/",
+      "sa_li_soutni": [
+        "Gwo varyasyon jewografik, sosyal ak selon kontèks kominikasyon.",
+        "Atlas lengwistik Fattier (1998) baze sou done ki te ranmase nan kòmansman ane 1980 yo; mizajou nesesè akoz chanjman demografik."
+      ],
+      "limit": "Rezime konferans; li mande nouvo koleksyon done pou sitiyasyon aktyèl la."
+    },
+    {
+      "id": "plantuse_haiti",
+      "tit": "Pl@ntUse — Glossary of plantnames in Haiti",
+      "url": "https://plantuse.plantnet.org/en/Glossary_of_plantnames_in_Haiti",
+      "sa_li_soutni": [
+        "Gen yon lis non plant ki soti nan erbaryòm Ekmann Ministè Agrikilti Ayiti.",
+        "Lis la melanje non franse rejyonal ann Ayiti ak non kreyòl."
+      ],
+      "limit": "Lis la pa bay toujou kote egzak yo itilize chak non; non syantifik yo pa tout revize sistematikman."
+    },
+    {
+      "id": "govain_2022",
+      "tit": "Renauld Govain (2022), La question linguistique haïtienne : histoire, usages et description",
+      "url": "https://doi.org/10.13140/RG.2.2.31719.11689",
+      "sa_li_soutni": [
+        "Twa gwo zòn varyasyon: sant, nò, sid.",
+        "Kad jeyografik jeneral: Lwès, Sidès ak yon pati Nip nan sant; Latibonit, Sant/Plato Santral, Nò, Nòdès, Nòdwès nan nò; Grandans ak pati sidwès Nip nan sid.",
+        "Egzanp diferans leksikal ak mòfosentaksik; bezwen pran sans mo yo selon zòn."
+      ],
+      "limit": "Otè a note pa gen etid sistematik konplè sou tout varyasyon sa yo; kad zòn yo pa yon kat presi pou chak komin."
+    },
+    {
+      "id": "ldc_haitian_creole_lsp",
+      "tit": "Language Specific Peculiarities Document for Haitian Creole as Spoken in Haiti",
+      "url": "https://catalog.ldc.upenn.edu/docs/LDC2017S03/LSP_201_final.pdf",
+      "sa_li_soutni": [
+        "Dekri zòn Nò, Lwès ak Sid kòm twa gwo zòn dyalektal nan sous li site.",
+        "Dokimante ake nan Nò, kin/ken a + pwonon nan Nò, epi pe + vèb nan Sid."
+      ],
+      "limit": "Dokiman deskriptif ki sèvi ak rechèch pi ansyen; se pa yon sondaj aktyèl nan chak depatman."
+    }
+  ],
+  "gwo_zon_rechèch": [
+    {
+      "id": "nò",
+      "non": "Nò",
+      "depatman_ki_nan_zòn_rechèch_la": [
+        "Latibonit",
+        "Sant",
+        "Nò",
+        "Nòdès",
+        "Nòdwès"
+      ],
+      "sous": [
+        "govain_2022"
+      ],
+      "nòt": "Kad jeneral Govain (2022). Sant/Plato Santral antre nan gwo zòn nò a nan modèl sa a; sa pa vle di chak komin oswa chak moun sèvi ak menm fòm yo."
+    },
+    {
+      "id": "sant",
+      "non": "Sant",
+      "depatman_ki_nan_zòn_rechèch_la": [
+        "Lwès",
+        "Sidès",
+        "Nip (yon pati)"
+      ],
+      "sous": [
+        "govain_2022"
+      ],
+      "nòt": "Nip travèse sant ak sid nan kad la; pa bay tout depatman an yon sèl etikèt."
+    },
+    {
+      "id": "sid",
+      "non": "Sid",
+      "depatman_ki_nan_zòn_rechèch_la": [
+        "Grandans",
+        "Sid",
+        "Nip (sidwès)"
+      ],
+      "sous": [
+        "govain_2022"
+      ],
+      "nòt": "Se yon kad jeneral, pa yon kat presi pou chak komin."
+    }
+  ],
+  "depatman": [
+    {
+      "non": "Latibonit",
+      "zòn_rechèch": "nò",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Latibonit"
+      ]
+    },
+    {
+      "non": "Sant",
+      "zòn_rechèch": "nò",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Plato Santral"
+      ]
+    },
+    {
+      "non": "Grandans",
+      "zòn_rechèch": "sid",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Grandans"
+      ]
+    },
+    {
+      "non": "Nip",
+      "zòn_rechèch": [
+        "sant",
+        "sid"
+      ],
+      "estati": "zòn tranzisyon; sous la separe yon pati sant ak sidwès depatman an; bezwen validasyon komin pa komin",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Nippes"
+      ]
+    },
+    {
+      "non": "Nò",
+      "zòn_rechèch": "nò",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Nord",
+        "Nò Ayiti"
+      ]
+    },
+    {
+      "non": "Nòdès",
+      "zòn_rechèch": "nò",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Nòdès"
+      ]
+    },
+    {
+      "non": "Nòdwès",
+      "zòn_rechèch": "nò",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Nòdwès"
+      ]
+    },
+    {
+      "non": "Lwès",
+      "zòn_rechèch": "sant",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Lwès"
+      ]
+    },
+    {
+      "non": "Sid",
+      "zòn_rechèch": "sid",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Sid Ayiti"
+      ]
+    },
+    {
+      "non": "Sidès",
+      "zòn_rechèch": "sant",
+      "estati": "kad pwovizwa; bezwen validasyon lokal",
+      "sous_kad_jeyografik": [
+        "govain_2022"
+      ],
+      "lòt_non_oswa_fòm_rechèch": [
+        "Sidès"
+      ]
+    }
+  ],
+  "varyasyon": [
+    {
+      "id": "nord_3sg_i_y",
+      "zòn": "nò",
+      "kategori": "mòfosentaks",
+      "konsèp": "Pwonon 3yèm pèsonn sengilye",
+      "fòm_estanda": [
+        "li",
+        "l"
+      ],
+      "fòm_rejyonal": [
+        "i",
+        "y"
+      ],
+      "egzanp_ki_dokimante": [
+        "i gen"
+      ],
+      "rekonesans_fraz": [
+        "i gen"
+      ],
+      "sans": "Pwonon ki refere ak yon sèl moun oswa antite nan 3yèm pèsonn.",
+      "règ_toma": "Rekonèt fòm nan kòm yon varyant nò ki dokimante; pa rele l fot. Nan repons ekri, itilize fòm estanda BèlRekòt la sof si itilizatè a mande yon lòt jan pale.",
+      "sous": [
+        "valdman_2015"
+      ],
+      "estati": "dokimante nan etid Kap Ayisyen; limit jeyografik dwe respekte"
+    },
+    {
+      "id": "nord_possesif_kin_a",
+      "zòn": "nò",
+      "kategori": "mòfosentaks",
+      "konsèp": "Konstriksyon posesif",
+      "fòm_estanda": [
+        "pa + pwonon"
+      ],
+      "fòm_rejyonal": [
+        "kin a + pwonon",
+        "kay a + nonm nan"
+      ],
+      "egzanp_ki_dokimante": [
+        "liv sa se kin a w",
+        "kay a nonm nan"
+      ],
+      "rekonesans_fraz": [
+        "liv sa se kin a w",
+        "kin a w",
+        "kay a nonm nan"
+      ],
+      "sans": "Yon fason rejyonal pou make relasyon posesyon.",
+      "règ_toma": "Konprann konstriksyon an dapre kontèks; pa korije itilizatè a ni sipoze tout moun nan Nò itilize l.",
+      "sous": [
+        "valdman_2015",
+        "apics_hc"
+      ],
+      "estati": "dokimante nan sous akademik; bezwen verifikasyon sou itilizasyon aktyèl pa komin"
+    },
+    {
+      "id": "sid_aspe_pe",
+      "zòn": "sid",
+      "kategori": "makè tan/aspe",
+      "konsèp": "Aksyon k ap dewoule",
+      "fòm_estanda": [
+        "ap + vèb"
+      ],
+      "fòm_rejyonal": [
+        "pe + vèb"
+      ],
+      "egzanp_ki_dokimante": [
+        "mwen pe travay"
+      ],
+      "rekonesans_fraz": [
+        "mwen pe travay",
+        "m pe travay"
+      ],
+      "sans": "Nan kèk deskripsyon varyasyon sid la, pe sèvi kote estanda a sèvi ak ap pou aksyon k ap dewoule.",
+      "règ_toma": "Rekonèt estrikti a kòm varyasyon posib; pa pran l pou erè otomatik. Pa jeneralize l sou tout Sid la san validasyon aktyèl.",
+      "sous": [
+        "ldc_haitian_creole_lsp"
+      ],
+      "estati": "dokimante nan dokiman deskriptif; bezwen dezyèm validasyon akademik ak teren"
+    },
+    {
+      "id": "sid_pliryel_la_yo",
+      "zòn": "sid",
+      "kategori": "mòfosentaks",
+      "konsèp": "Mak pliryèl ak detèminan definitif",
+      "fòm_estanda": [
+        "non + yo"
+      ],
+      "fòm_rejyonal": [
+        "non + la yo"
+      ],
+      "egzanp_ki_dokimante": [
+        "ti nèg la yo"
+      ],
+      "rekonesans_fraz": [
+        "ti neg la yo"
+      ],
+      "sans": "Gen kèk varyete nan Sid la kote mak definitif la ak mak pliryèl la parèt ansanm.",
+      "règ_toma": "Rekonèt fòm nan si kontèks la klè; pa imite l nan tout repons ni klase l kòm erè.",
+      "sous": [
+        "apics_hc"
+      ],
+      "estati": "dokimante nan APiCS avèk referans Fattier; bezwen validasyon aktyèl pa komin"
+    },
+    {
+      "id": "nord_ake",
+      "zòn": "nò",
+      "kategori": "varyasyon fonolojik/lek­sikal nan prepozisyon",
+      "konsèp": "Prepozisyon ki vle di ak/avèk",
+      "fòm_estanda": [
+        "ak",
+        "avèk",
+        "avè"
+      ],
+      "fòm_rejyonal": [
+        "ake"
+      ],
+      "egzanp_ki_dokimante": [
+        "vini ake m"
+      ],
+      "rekonesans_fraz": [
+        "vini ake m"
+      ],
+      "sans": "Fòm ake dokimante kòm yon varyant ki parèt souvan nan Nò nan deskripsyon yo site.",
+      "règ_toma": "Konprann ake kòm yon fòm rejyonal posib pou ak/avèk; pa fè koreksyon otomatik epi pa sipoze tout moun nan Nò itilize l.",
+      "sous": [
+        "ldc_haitian_creole_lsp",
+        "govain_2022"
+      ],
+      "estati": "dokimante nan deskripsyon; bezwen verifikasyon aktyèl pa komin"
+    }
+  ],
+  "plan_validasyon_teren": [
+    {
+      "etap": 1,
+      "travay": "Rekritman patisipan volontè nan chak depatman; chèche divèsite laj, zòn riral/iben ak eksperyans agrikòl.",
+      "prèv": "Konsantman ak kòd anonim; pa kolekte adrès kay oswa kowòdone GPS."
+    },
+    {
+      "etap": 2,
+      "travay": "Fè entèvyou kout sou non plant, pati plant, zouti, travay tè, lapli, ensèk, maladi ak rekòt.",
+      "prèv": "Anrejistreman sèlman avèk konsantman; transkripsyon ak lokalite nan nivo depatman/komin si moun nan dakò."
+    },
+    {
+      "etap": 3,
+      "travay": "Konpare menm konsèp la nan plizyè lokalite; separe varyasyon rejyonal, laj, pwofesyon ak kontèks.",
+      "prèv": "Omwen de sous endepandan pou chak varyant anvan li pase nan estati 'verifye'."
+    },
+    {
+      "etap": 4,
+      "travay": "Fè yon agwonòm verifye sans plant oswa maladi yo, epi yon lengwis/editè kreyòl verifye fòm ak sans lan.",
+      "prèv": "Fich validasyon ak dat, sous, nivo konfyans ak limit jeyografik."
+    },
+    {
+      "etap": 5,
+      "travay": "Teste Toma ak fraz natif natal, tankou kesyon vwa ak transkripsyon, epi mezire si li konprann san li pa imite oswa stigmatize aksan an.",
+      "prèv": "Tès konpreyansyon, erè sans, ak evalyasyon moun ki pale varyant lan."
+    }
+  ]
+}

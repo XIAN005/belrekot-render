@@ -1,0 +1,11 @@
+BèlRekòt - credits / third-party
+- Oswald (ASR Kreyòl): Apache-2.0
+- Fatiman (TTS Kreyòl): CC-BY-4.0, credit jsbeaudry
+- Makandal (LLM): Gemma terms of use (gated, HF token)
+- Open-Meteo (weather): CC-BY-4.0, https://open-meteo.com
+- Fonts: Google Fonts (open licenses)
+- Agronomic data: Memento de l'agronome + 1990 base, unvalidated: have an agronomist check before field use.
+
+Données de cultures v5 : manuel GRET/FAMV (1990) et gids Agrodok 28 (2004), 30 (2007), 2 (2005), Agromisa/CTA. Version créole rédigée par l'équipe, à faire relire. Les noms de produits chimiques ont été retirés de l'app et de Toma.
+
+Poppins (Indian Type Foundry), SIL Open Font License 1.1, enkòpore nan app la (sub-ansanm latin).
