@@ -4,7 +4,7 @@ Copie **à plat** du projet BèlRekòt (le contenu de `BelRekot-resous/` est ici
 
 Assistant mobile 100 % kreyòl pour agriculteurs haïtiens : météo + conseil d'arrosage, 31 fiches de cultures, diagnostic par photo, conversation vocale, jounal jaden. Hackathon Ayiti AI 2026 — *l'IA au-delà des conditions idéales*.
 
-> **Démo en ligne :** `À REMPLIR : https://…onrender.com` · **Santé :** `<URL>/api/health`
+> **Démo en ligne :** https://belrekot.onrender.com · **Santé :** `https://belrekot.onrender.com/api/health`
 
 ---
 

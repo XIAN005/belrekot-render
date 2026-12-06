@@ -2,7 +2,7 @@
 
 > **Qui l'utilise, en Haïti ?** Un·e agriculteur·rice (maraîcher, planteur de riz, de maïs, de haricot, de tomate…) qui a un téléphone Android, une connexion intermittente, et qui parle créole. Il/elle ne lit pas un manuel de 200 pages : il/elle veut savoir *quand arroser, si la pluie arrive, ce que cette feuille a*, dans sa langue, même sans réseau.
 
-**Démo en ligne :** `À REMPLIR : https://…`  ·  **Vidéo de pitch :** `À REMPLIR`
+**Démo en ligne :** https://belrekot.onrender.com  ·  **Santé :** https://belrekot.onrender.com/api/health
 **Statut (à tenir à jour) :** voir section 6.
 
 ## 1. Ce que fait BèlRekòt
