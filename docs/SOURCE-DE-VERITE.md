@@ -23,7 +23,7 @@
 | Modèle de maladies absent | Diagnostic par Gemini seul |
 | Internet coupé | Fiches, Jounal, météo en cache (« Dènye done »), conseils hors ligne |
 
-**Avant le pitch (15 min) :** `python3 tools/check.py` · Colab : cellules 0→6, puis 7 si doute · tester 3 questions + 1 photo + le micro sur le vrai téléphone · avoir une **vidéo de démo** prête · garder le zip de la dernière version qui marche.
+**Avant le pitch (15 min) :** `python3 tools/check.py` · Colab : cellules 0→6, puis 7 si doute · rejouer 3 questions + 1 photo + le micro sur le téléphone de démo (déjà validé sur plusieurs appareils) · avoir une **vidéo de démo** prête · garder le zip de la dernière version qui marche.
 
 ## 5. Lint linguistique de l'interface (étape 5, gid v1.1)
 - `node tests/lint_ui.js` (serveur `app/` sur le port 8766) lit le texte visible + `aria-label`/`title`/`placeholder` de toutes les pages et signale : termes à éviter (offline, backup, restore…), graphies (wouze/awozaj, Dyagnostik, Paramèt), unités collées au chiffre (`25 °C`), fuites techniques, espace avant virgule/point.

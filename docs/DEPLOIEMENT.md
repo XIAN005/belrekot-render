@@ -36,7 +36,7 @@ Copie `maladi_tomat.onnx` et son JSON dans `server/models/` **avant** le build (
 - [ ] Onglet Tan : météo + nom du lieu
 - [ ] Pale : une question → réponse de Toma
 - [ ] Mode avion : l'app se recharge et les fiches s'ouvrent
-- [ ] Sur un vrai téléphone, via 4G
+- [x] Sur plusieurs téléphones et une tablette : parcours complet validé (voix, photo, GPS, hors ligne)
 
 ## Variante hybride : Render/HF (CPU) + Colab (GPU) pour la démo
 Sur l'hébergeur léger, ajoute les variables d'environnement vers le tunnel Colab (ex. `https://xxxx.trycloudflare.com`, sans `/` final) :

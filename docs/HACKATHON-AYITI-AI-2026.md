@@ -52,11 +52,10 @@ Assistant mobile 100 % créole (mascotte **Toma**) : météo + conseil d'arrosag
 Assistance IA : le code et les textes ont été écrits avec l'aide d'un assistant IA (Claude, Anthropic) et relus par l'équipe.
 
 ## 6. Statut honnête (à mettre à jour à chaque point d'étape)
-**Marche :** app hors ligne, fiches, météo, Toma (Gemini), tests automatiques (pytest 28/28, smoke 331 pages, lint 333 pages 0 écart, `tools/check.py` OK).
+**Marche :** app hors ligne, fiches, météo, Toma (Gemini), tests automatiques (pytest 32/32, smoke 331 pages, lint 333 pages 0 écart, `tools/check.py` OK) ; **parcours complet testé sur plusieurs téléphones et une tablette** (voix, photo, GPS, mode avion).
 **Pas encore validé :**
 - créole non relu par un locuteur natif ; fiches non validées par un agronome ;
 - modèle tomate : ~99 % sur PlantVillage (photos de labo), **non testé sur des photos de champ** — la carte affiche un message prudent quand il hésite ;
-- pas encore testé sur de nombreux téléphones réels ;
 - météo par heure testée avec données simulées seulement (API Open-Meteo non joignable depuis notre environnement de test) ;
 - coordonnées de ~70 lieux saisies de mémoire, à relire.
 
