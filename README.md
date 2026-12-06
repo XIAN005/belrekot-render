@@ -377,3 +377,9 @@ thinkingBudget=0 est refusé par gemini-3.x (400 « invalid argument ») : on en
 
 ## v116 — Un seul écran d'accueil
 - Splash interne de l'app retiré (le système affiche déjà le sien au lancement de la PWA) : ouverture ~1,3 s plus rapide. `manifest.webmanifest` : `background_color` #eaefe6 (comme le fond de l'app) pour éviter le flash blanc. En mode sombre le splash système reste clair (limite du manifeste).
+
+## v117 — Correctif avatar de Toma
+- Le rond vert derrière Toma dans Pale venait d'un conflit de nom CSS (`.av`, ajouté en v110 pour l'avatar du profil Paramèt). Renommé `.pav` : l'avatar de Pale redevient transparent.
+
+## v118 — Écran d'accueil sans rond vert
+- Le rond vert derrière Toma dans l'intro est retiré (Toma sur le fond de l'app, comme dans Pale).

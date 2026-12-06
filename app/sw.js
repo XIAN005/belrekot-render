@@ -1,4 +1,4 @@
-const V='belrekot-v116',FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const V='belrekot-v118',FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 /* Paj la (navigasyon) sòti sou rezo a DABÒ (max 4 s) pou toujou gen dènye vèsyon; si pa gen rezo, li sòti nan kachèt. Rès fichye yo: kachèt dabò. */
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('belrekot-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

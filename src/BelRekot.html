@@ -104,8 +104,8 @@ dl{margin:0;display:grid;gap:12px} dt{font-size:calc(13px*var(--fs,1));letter-sp
 .jt[aria-pressed=true] .jb{background:var(--card)}
 .phd{display:flex;align-items:center;gap:12px;margin:10px 2px 14px;color:var(--mute);font-size:calc(15px*var(--fs,1));line-height:1.35}.phd .jb{width:44px;height:44px;border-radius:14px}.phd .jb.mute{background:var(--line);color:var(--mute)}
 .prof{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:8px 4px;background:none;border:0;min-height:56px}.prof .rt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.prof b{font-family:var(--font-d);font-size:calc(19px*var(--fs,1))}.prof small{color:var(--mute);font-size:calc(14px*var(--fs,1))}
-.av{width:48px;height:48px;border-radius:50%;background:var(--leaf);color:var(--card);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:22px;font-weight:700;flex:none}
-.av svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.qk .jt:disabled{opacity:.5}
+.pav{width:48px;height:48px;border-radius:50%;background:var(--leaf);color:var(--card);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:22px;font-weight:700;flex:none}
+.pav svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.qk .jt:disabled{opacity:.5}
 .tone-rain .ic{background:var(--rain-soft);color:var(--rain)}.tone-warn .ic{background:var(--warn-soft);color:var(--warn)}.tone-mute .ic{background:var(--line);color:var(--mute)}
 .jask{font-family:var(--font-d);font-size:calc(19px*var(--fs,1))}
 .jkp{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}
@@ -231,7 +231,7 @@ button[aria-pressed=true].pick{border-color:var(--leaf);background:var(--ok-soft
 .bigphoto .cam{width:56px;height:56px;color:var(--leaf);stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .av{float:left;margin:0 8px 2px 0}.msg.a{overflow:hidden}
 .intro{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding-block:28px 12px}
-.intro .face{width:176px;height:176px;border-radius:50%;background:var(--ok-soft);display:flex;align-items:center;justify-content:center}
+.intro .face{width:176px;height:176px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .intro h1{font-size:calc(30px*var(--fs,1))} .g{display:flex;gap:12px;align-items:center}.intro .g{text-align:left;width:100%}nav[hidden]{display:none} .intro button{width:100%}
 .dots3{display:flex;gap:8px;margin-top:8px} .dots3 i{display:block;width:10px;height:10px;border-radius:50%;background:var(--line)} .dots3 i.on{background:var(--leaf)}
 .crops .sect{grid-column:1/-1;font-size:calc(13px*var(--fs,1));font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-top:10px}
@@ -1044,7 +1044,7 @@ function pgParam0(p) {
   const TONE = ['ok', 'rain', 'warn', 'mute'];
   return { title: 'Paramèt', html: `${hint}
     <div class="card stack" id="phub"><div class="row hero-top"><div class="label">Pwofil ou</div>${lastbk ? `<span class="pill ok">kopi ${agoTxt(lastbk)}</span>` : `<span class="pill warn">poko gen kopi</span>`}</div>
-      <button type="button" class="prof" data-go="param-non"><span class="av" aria-hidden="true">${UNAME ? esc(ini) : ico('user')}</span><span class="rt"><b>${UNAME ? esc(UNAME) : 'Mete non ou'}</b><small>${GEO ? 'GPS · tou pre ' + esc(city) : esc(city)}${r ? ' · ' + esc(r.ht) : ''}</small></span>${CHEV}</button>
+      <button type="button" class="prof" data-go="param-non"><span class="pav" aria-hidden="true">${UNAME ? esc(ini) : ico('user')}</span><span class="rt"><b>${UNAME ? esc(UNAME) : 'Mete non ou'}</b><small>${GEO ? 'GPS · tou pre ' + esc(city) : esc(city)}${r ? ' · ' + esc(r.ht) : ''}</small></span>${CHEV}</button>
       ${quick}</div>
     ${GROUPS.map(([gt, its], i) => `<div class="label" style="margin:18px 4px 6px">${gt}</div><div class="list tone-${TONE[i]}">${its.map(([g, t, sub, ic, kw]) => `<div data-kw="${esc((t + ' ' + sub + ' ' + kw).toLowerCase())}">${row(g, t, sub, '', '', ic)}</div>`).join('')}</div>`).join('')}
     <div class="mute" style="text-align:center;margin:18px 0 4px">${NAME} · done yo rete sou telefòn ou</div>`,
