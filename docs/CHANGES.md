@@ -290,3 +290,7 @@ thinkingBudget=0 est refusé par gemini-3.x (400 « invalid argument ») : on en
 
 ## v125 — Huit icônes de cultures améliorées
 - Diri, Lam veritab, Pwa kongo, Fig, Kokoye, Piman, Kafe et Vetiv : dessins SVG plus reconnaissables (feuilles, textures, traits renforcés), intégrés depuis l'archive v123-icones sans reprendre ses animations circulaires.
+
+## v126 — Météo : recul sur HTTP 429
+- Client : après un 429 d'Open-Meteo, plus de nouvel appel pendant 5 minutes ; les dernières données sauvegardées restent affichées, pas de 2e essai 25 s plus tard.
+- Serveur : cache des réponses Open-Meteo porté de 5 à 15 minutes ; sur 429, l'ancienne valeur du cache est servie au lieu de propager l'erreur.

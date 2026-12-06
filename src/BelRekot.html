@@ -756,7 +756,7 @@ async function geoWhy(err) {
   return fr ? geoMsg('frame') : geoMsg('asked');
 }
 /** Charge les prévisions (3 modèles, repli sur 1) ; en cas d'échec, reprend le cache puis la démo. */
-let WXOK = 0;
+let WXOK = 0, WX429 = 0;
 /** Mise à jour automatique de la météo : au retour dans l'app et toutes les 10 min, si les données ont plus de 30 min ou sont hors ligne. */
 async function autoWx(force) {
   if (document.visibilityState === 'hidden' || autoWx.busy) return;
@@ -767,18 +767,22 @@ async function autoWx(force) {
 }
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#wxre'); if (!b) return; b.textContent = 'Ap eseye…'; b.disabled = true; Promise.resolve(loadForecast()).catch(() => {}).finally(() => render()); });
 async function loadForecast() {
+  if (Date.now() < WX429) return; /* service météo saturé : on garde les données déjà affichées */
   const [lat, lon] = coords(), key = fcKey(), to = slowNet() ? 20000 : 10000;
+  let limited = false;
   try {
-    let d, hr = null, hh = !isSaver(); try { const w = await netT(wxUrl(lat, lon, true, hh), {}, to); d = parseDaily(w.daily, w.elevation); hr = hh ? parseHourly(w) : null; } catch (e1) { const w = await netT(wxUrl(lat, lon, false, hh), {}, to); d = parseDaily(w.daily, w.elevation); hr = hh ? parseHourly(w) : null; }
+    let d, hr = null, hh = !isSaver(); try { const w = await netT(wxUrl(lat, lon, true, hh), {}, to); d = parseDaily(w.daily, w.elevation); hr = hh ? parseHourly(w) : null; } catch (e1) { if (e1 && e1.status === 429) throw e1; const w = await netT(wxUrl(lat, lon, false, hh), {}, to); d = parseDaily(w.daily, w.elevation); hr = hh ? parseHourly(w) : null; }
     FC = d; HR = hr; live = true; CACHED = 0; WXOK = Date.now();
     store('fc', JSON.stringify({ city, k: key, ts: Date.now(), h: HR, d: FC.map(x => ({ ...x, date: x.date.toISOString() })) }));
   } catch (e) {
+    limited = !!(e && e.status === 429);
+    if (limited) WX429 = Date.now() + 5 * 6e4; /* 5 min de pause, on ne martèle pas l'API gratuite */
     let c = null; try { c = JSON.parse(store('fc') || 'null'); } catch (_) {}
     if (c && (c.k || c.city) === fcKey() && Array.isArray(c.d) && c.d.length && Date.now() - c.ts < 3 * 864e5) { FC = c.d.map(x => ({ ...x, date: new Date(x.date) })); HR = Array.isArray(c.h) ? c.h : null; live = false; CACHED = c.ts; }
     else { FC = demoForecast(scen); live = false; CACHED = 0; }
   }
   if (location.hash.slice(1).startsWith('tan') || !location.hash) render();
-  if (!live && loadForecast.retry !== fcKey() + '|1') { loadForecast.retry = fcKey() + '|1'; setTimeout(loadForecast, 25000); } /* 2e essai si le 1er a echoue */
+  if (!live && !limited && loadForecast.retry !== fcKey() + '|1') { loadForecast.retry = fcKey() + '|1'; setTimeout(loadForecast, 25000); } /* 2e essai si le 1er a echoue, sauf sur 429 */
 }
 /** Affiche tout de suite la dernière météo sauvegardée, pendant que le réseau répond. */
 function primeForecast() { /* montre tout de suite les dernières données sauvegardées, avant que le réseau réponde */

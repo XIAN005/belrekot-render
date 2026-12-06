@@ -8,6 +8,7 @@ import time
 import math
 import re
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -47,19 +48,23 @@ DAYS = ["lendi", "madi", "mèkredi", "jedi", "vandredi", "samdi", "dimanch"]
 MONTHS = ["janvye", "fevriye", "mas", "avril", "me", "jen", "jiyè", "out", "septanm", "oktòb", "novanm", "desanm"]
 
 
-_HTTP_CACHE = {}   # url -> (ts, data) : move tan / jeokodaj pa chanje chak segonn, 5 min ase (repons pi vit)
+_HTTP_CACHE = {}   # url -> (ts, data) : move tan / jeokodaj ; 15 min, et ancienne valeur servie sur 429
 
 
 def _get_json(url, timeout=12):
-    """GET JSON avec délai ; lève une erreur lisible. Cache 5 min pour open-meteo."""
+    """GET JSON avec délai ; cache 15 min pour open-meteo, repli sur l'ancienne valeur si l'API est saturée (429)."""
     cacheable = "open-meteo" in url
-    if cacheable:
-        hit = _HTTP_CACHE.get(url)
-        if hit and time.time() - hit[0] < 300:
-            return hit[1]
+    hit = _HTTP_CACHE.get(url) if cacheable else None
+    if hit and time.time() - hit[0] < 900:
+        return hit[1]
     request = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "application/json"})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        data = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            data = json.load(response)
+    except urllib.error.HTTPError as e:
+        if e.code == 429 and hit:
+            return hit[1]      # meilleur que rien : même une valeur un peu ancienne
+        raise
     if cacheable:
         if len(_HTTP_CACHE) > 200:
             _HTTP_CACHE.clear()
