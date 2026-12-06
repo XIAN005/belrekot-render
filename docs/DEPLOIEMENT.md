@@ -40,3 +40,7 @@ Copie `maladi_tomat.onnx` et son JSON dans `server/models/` **avant** le build (
 
 ## Variante hybride : Render/HF (CPU) + Colab (GPU) pour la démo
 Sur l'hébergeur léger, ajoute la variable `GPU_SERVER_URL` = adresse du tunnel Colab (sans `/` final). Le serveur lui demande d'abord `/api/diagnose` (délai `GPU_SERVER_TIMEOUT`, 6 s) ; s'il ne répond pas, il se met en pause `GPU_SERVER_COOLDOWN` s (60), puis utilise le modèle ONNX local s'il existe, sinon **Gemini Vision seul**, sans erreur. Sans la variable, rien ne change. La voix GPU (Fatiman/Oswald) passe, elle, par `window.BELREKOT_API` (app) vers le serveur Colab.
+
+## Vwa Colab sou lyen Render la (v122) : `VOICE_SERVER_URL`
+Sur Render, ajoute `VOICE_SERVER_URL` = adresse du tunnel Colab (ex. `https://xxxx.trycloudflare.com`, sans `/` final). Render envoie alors `/api/tts` (Fatiman) et `/api/stt` (Oswald) au GPU ; `/api/health` annonce `voice_ready` / `speech_ready` d'après une sonde en arrière-plan (jamais bloquante). Si Colab est éteint, injoignable ou en erreur : pause de 30 s, et l'app utilise la voix et le micro du téléphone, sans message d'erreur. Le tunnel change à chaque lancement : mets à jour la variable (Render redéploie en ~1-2 min) ou, plus simple, ouvre directement l'adresse Colab sur le téléphone pour la démo.
+Réglages : `VOICE_TTS_TIMEOUT` (40 s), `VOICE_STT_TIMEOUT` (30 s), `VOICE_COOLDOWN` (30 s).

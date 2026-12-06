@@ -383,3 +383,20 @@ thinkingBudget=0 est refusé par gemini-3.x (400 « invalid argument ») : on en
 
 ## v118 — Écran d'accueil sans rond vert
 - Le rond vert derrière Toma dans l'intro est retiré (Toma sur le fond de l'app, comme dans Pale).
+
+## v119 — Installation PWA plus fiable
+- `sw.js` : l'installation ne casse plus si un fichier manque (chaque fichier mis en cache séparément).
+- `manifest.webmanifest` : `id`, `start_url` « ./ », icônes `any` + `maskable` séparées.
+- Paramèt : carte « Mete Toma sou ekran akèy ou » : bouton **Enstale** (Chrome/Edge/Samsung, événement `beforeinstallprompt`) ou **Kijan?** avec les étapes Android/iPhone. Masquée quand l'app est déjà installée.
+
+## v120 — Icônes de cultures plus belles
+- Tuiles teintées par catégorie (céréales, racines, fruits, légumes, légumineuses, autres), léger relief et ombre sous l'icône ; s'adapte au thème clair/sombre (`color-mix`).
+- 6 icônes redessinées : sorgho, riz, malanga, arachide, haricot, gombo.
+
+## v121 — Conversation vocale plus claire
+- Plus de question/réponse périmées pendant l'écoute (la réponse précédente reste, atténuée) ; bulle pour la question, carte défilante pour la réponse de Toma ; halo et bouton colorés par état (écoute vert, réflexion ambre avec points animés, parole bleu) ; « Anile » en bouton ; photo : « Montre m yon foto ».
+
+## v122 — Voix Colab (GPU) sur le lien Render
+- `server/voice_proxy.py` + variable `VOICE_SERVER_URL` : le serveur léger (Render) confie `/api/tts` (Fatiman) et `/api/stt` (Oswald) au serveur Colab ; sonde de santé en arrière-plan ; pause de 30 s si le GPU ne répond pas ; repli automatique sur la voix/micro du téléphone.
+- App : `probeVoice()` lit `/api/health` (`voice_ready`, `speech_ready`) : sans voix serveur, voix et micro du téléphone tout de suite (plus de 2 essais ratés).
+- Notebook Colab : `BELREKOT_RATE=200` (Render envoie tout depuis une seule IP). 4 tests ajoutés (pytest 32).

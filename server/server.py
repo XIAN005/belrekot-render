@@ -24,6 +24,7 @@ import threading
 import hashlib
 import hmac
 import plant_disease
+import voice_proxy
 import time
 import urllib.error
 import urllib.request
@@ -169,7 +170,7 @@ def health():
     """Sante piblik: pa ekspoze non modèl, aparèy, kle oswa detay erè entèn."""
     required = ("llm" in M) if LLM == "makandal" else bool(os.getenv("GEMINI_API_KEY"))
     return {"status": _STARTUP_STATE["status"], "ready": bool(required),
-            "voice_ready": bool(M.get("tts")), "speech_ready": bool(M.get("asr")), "disease_ready": bool(plant_disease.ready())}
+            "voice_ready": bool(M.get("tts")) or voice_proxy.status()[0], "speech_ready": bool(M.get("asr")) or voice_proxy.status()[1], "disease_ready": bool(plant_disease.ready())}
 
 
 # ------------------------------------------------------------------ chat (Makandal + zouti)
@@ -529,6 +530,14 @@ def diagnose(d: Diag):
 def stt(audio: UploadFile = File(...), lang: str = Form("ht")):
     """Audio -> texte (Oswald). Fonction synchrone : FastAPI la lance dans un fil, le serveur reste libre."""
     if "asr" not in M:
+        if voice_proxy.available():   # serveur léger : dictée confiée au GPU (Colab) ; sinon l'app se rabat sur le micro du navigateur
+            try:
+                raw = audio.file.read(MAX_AUDIO + 1)[:MAX_AUDIO]
+                body, ct = voice_proxy.multipart({"lang": lang}, "audio", audio.filename or "a.webm", audio.content_type or "audio/webm", raw)
+                out, _ = voice_proxy.forward("/api/stt", body, {"Content-Type": ct}, voice_proxy.TIMEOUT_STT)
+                return JSONResponse(json.loads(out.decode()))
+            except Exception as e:
+                print("voix GPU (stt) pa reponn:", type(e).__name__)
         return JSONResponse({"text": "", "error": "Oswald pa chaje"}, status_code=503)
     try:
         pcm = decode_audio(audio.file.read(MAX_AUDIO + 1)[:MAX_AUDIO])
@@ -642,6 +651,15 @@ def tts_warmup():
 def tts(s: Say):
     """Texte -> audio (Fatiman), MP3 40 kb/s par défaut, WAV en repli. Kach sou chak fraz."""
     if "tts" not in M:
+        if voice_proxy.available():   # serveur léger : voix confiée au GPU (Colab) ; sinon l'app se rabat sur la voix du téléphone
+            try:
+                payload = {"text": s.text[:600].strip()}
+                if s.voice:
+                    payload["voice"] = s.voice
+                out, ct = voice_proxy.forward("/api/tts", json.dumps(payload).encode(), {"Content-Type": "application/json"}, voice_proxy.TIMEOUT_TTS)
+                return Response(out, media_type=ct, headers={"Cache-Control": "private, max-age=300"})
+            except Exception as e:
+                print("voix GPU (tts) pa reponn:", type(e).__name__)
         return JSONResponse({"error": "Fatiman pa chaje"}, status_code=503)
     from fatiman import VOICES
     r = tts_render(s.text[:600].strip(), s.voice if s.voice in VOICES else VOICE)
