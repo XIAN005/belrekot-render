@@ -287,3 +287,6 @@ thinkingBudget=0 est refusé par gemini-3.x (400 « invalid argument ») : on en
 ## v124 — Retrait des animations circulaires
 - Suppression de l'anneau jaune tournant de l'état « M ap reflechi… », des halos pulsés des états listening/speaking et de la lueur animée derrière Toma.
 - Les états restent lisibles grâce au libellé et aux trois points, sans cercle animé ; le projecteur du guide est aussi statique.
+
+## v125 — Huit icônes de cultures améliorées
+- Diri, Lam veritab, Pwa kongo, Fig, Kokoye, Piman, Kafe et Vetiv : dessins SVG plus reconnaissables (feuilles, textures, traits renforcés), intégrés depuis l'archive v123-icones sans reprendre ses animations circulaires.
